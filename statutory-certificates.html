@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Statutory Certificates — TVS Lanka ISO Dashboard</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap');
 
 :root {
   --bg-0: #030509;
@@ -467,6 +466,9 @@ td.strong { color: var(--text-hi); font-weight: 600; }
 </style>
 <script src="gate.js"></script>
 <script src="i18n.js"></script>
+<link rel="stylesheet" href="ui.css"/>
+<script src="evidence.js"></script>
+<script src="ui.js"></script>
 </head>
 <body>
 <div class="bg-mesh"></div>
@@ -510,6 +512,10 @@ td.strong { color: var(--text-hi); font-weight: 600; }
       <div class="page-desc">All factory registration, environmental, fire, and labour certificates — current versions and superseded copies kept for audit trail.</div>
     </div>
 
+  <div class="section-title">Compliance timeline <span class="count">How long each certificate and report stays valid</span></div>
+  <div class="panel glass" id="ui-timeline"></div>
+
+  <div class="section-title">Certificates <span class="count">Current and superseded copies</span></div>
   <div class="grid grid-2">
 
     <div class="cat-card glass">
@@ -538,7 +544,7 @@ td.strong { color: var(--text-hi); font-weight: 600; }
       <div class="cat-head"><div class="cat-title">🌱 Environmental</div></div>
       <div class="doc-list">
         <a class="doc-row" href="https://drive.google.com/file/d/1gO0TjTQUcxuXO3s1svAhrYFZZiTxw1YX/view" target="_blank">
-      <div><div class="name">EPL — TVS Lanka 2026–2027</div><div class="meta">Central Environmental Authority</div></div>
+      <div><div class="name">EPL — TVS Lanka 2026–2027</div><div class="meta">Central Environmental Authority · valid to 22-Mar-2027</div></div>
       <div style="display:flex;align-items:center;gap:10px;"><span class="tag current">Current</span><span class="arrow">↗</span></div>
     </a>
         <a class="doc-row" href="https://drive.google.com/file/d/1zOdz81TydB6MXNVl_jj3ucbeF7Vo5WN3/view" target="_blank">
@@ -568,7 +574,7 @@ td.strong { color: var(--text-hi); font-weight: 600; }
       <div class="cat-head"><div class="cat-title">🧯 Fire & Emergency</div></div>
       <div class="doc-list">
         <a class="doc-row" href="https://drive.google.com/file/d/1Soa50sYMuWuknDpWk6h8J7YLBNwhi-wK/view" target="_blank">
-      <div><div class="name">Annual Fire Cover 2026–2027</div><div class="meta">Horana Urban Council</div></div>
+      <div><div class="name">Annual Fire Cover 2026–2027</div><div class="meta">Horana Urban Council · valid to 26-Mar-2027</div></div>
       <div style="display:flex;align-items:center;gap:10px;"><span class="tag current">Current</span><span class="arrow">↗</span></div>
     </a>
         <a class="doc-row" href="https://drive.google.com/file/d/1Qhd8OLkOT8Sj5DCKRJ2ccCsoEMkI9wkP/view" target="_blank">
@@ -596,6 +602,8 @@ td.strong { color: var(--text-hi); font-weight: 600; }
 
   <div class="section-title">IOSH Monitoring 2026–27 — Results <span class="count">Tested 14-Oct-2026 · valid to 13-Oct-2027</span></div>
   <div class="panel glass">
+    <div id="ui-iosh"></div>
+    <details class="ui-more"><summary>Show the results table</summary><div>
     <table>
       <tr><th>Test</th><th>Result</th><th>Limit</th><th>Status</th></tr>
       <tr><td class="strong">Respirable dust</td><td>0.138 – 0.381 mg/m³</td><td>3.0 mg/m³</td><td><span class="tag current">Within limit</span></td></tr>
@@ -606,6 +614,7 @@ td.strong { color: var(--text-hi); font-weight: 600; }
       <tr><td class="strong">Lighting</td><td>Main assembly line 169 – 238 lux, engine sub-assembly 144 – 171 lux</td><td>500 – 750 lux</td><td><span class="badge high">Action needed</span></td></tr>
       <tr><td class="strong">Indoor air (VOC)</td><td>59 ppm at petrol filling (SKD)</td><td>Improve ventilation</td><td><span class="badge high">Action needed</span></td></tr>
     </table>
+    </div></details>
     <div style="font-size:13px;color:var(--text-mid);line-height:1.7;margin-top:14px;">
       IOSH recommendations: mark hearing protection zones, issue and enforce ear protection, start a hearing conservation programme with audiometric tests; improve and add task lighting on the assembly line; improve ventilation at petrol filling.
     </div>

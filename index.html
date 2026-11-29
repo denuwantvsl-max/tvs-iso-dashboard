@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ISO 9001:2015 Dashboard — TVS Lanka ISO Dashboard</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap');
 
 :root {
   --bg-0: #030509;
@@ -467,6 +466,9 @@ td.strong { color: var(--text-hi); font-weight: 600; }
 </style>
 <script src="gate.js"></script>
 <script src="i18n.js"></script>
+<link rel="stylesheet" href="ui.css"/>
+<script src="evidence.js"></script>
+<script src="ui.js"></script>
 </head>
 <body>
 <div class="bg-mesh"></div>
@@ -510,49 +512,24 @@ td.strong { color: var(--text-hi); font-weight: 600; }
       <div class="page-desc">Live status for TVS Lanka's Quality Management System — certificates, NCRs, MRM tracking, and calibration, all linked directly to source documents in Google Drive.</div>
     </div>
 
-  <div class="alert warn">
-    <div>
-      <div class="a-title">🎯 Surveillance 2 — 21 December 2026: focus on Procurement, Stores, Logistics and Sales</div>
-      <div class="a-body">Surveillance 1 (13-Oct-2025) audited System Management, Production, Quality &amp; Transit, HR and Maintenance.
-      The processes <b>not</b> audited last time are the most likely to be sampled now: <b>Procurement / supplier evaluation, Stores,
-      Logistics / delivery and Sales / customer satisfaction</b> (Finance possible). Prepare these first. MRM, internal audit and NCRs are checked at every audit.
-      Final audit plan to be confirmed by Bureau Veritas.</div>
-    </div>
-  </div>
-  <div class="alert warn">
-    <div>
-      <div class="a-title">🗂️ 2026 MRM with Halcyon held 13-Oct-2026 — minutes to be uploaded</div>
-      <div class="a-body">The yearly ISO management review with our ISO consultants Halcyon was held on 13-Oct-2026. Upload its agenda and minutes before Surveillance 2.</div>
-    </div>
-  </div>
-  <div class="alert warn">
-    <div>
-      <div class="a-title">📏 Calibration Completed — Records Pending</div>
-      <div class="a-body">ICSC (QT2026-0494) calibration done on site. Calibration records to be issued upon payment. 2 pressure gauges at the fire pump house still to be calibrated (raised by Hirushan).</div>
-    </div>
+  <div id="ui-readiness"></div>
+
+  <div class="grid grid-4" style="margin-top:18px;">
+    <div class="kpi glass ok"><div class="num">7 / 7</div><div class="label">NCRs closed (incl. IB Joint Audit)</div></div>
+    <div class="kpi glass ok"><div class="num">0</div><div class="label">Expired statutory certificates</div></div>
+    <div class="kpi glass ok"><div class="num">33</div><div class="label">Factory Engineer certificates valid</div></div>
+    <div class="kpi glass ok"><div class="num">18</div><div class="label">Suppliers evaluated in 2026, all above 65%</div></div>
   </div>
 
-  <div class="grid grid-4" style="margin-top:26px;">
-    <div class="kpi glass warn"><div class="num" id="days-to-audit">—</div><div class="label">Days to Surveillance 2 (21 Dec 2026)</div></div>
-    <div class="kpi glass warn"><div class="num">13 Oct</div><div class="label">Last ISO MRM with Halcyon (2026) — minutes to upload</div></div>
-    <div class="kpi glass ok"><div class="num">6 / 6</div><div class="label">NCRs Closed (incl. IB Joint Audit)</div></div>
-    <div class="kpi glass ok"><div class="num">0</div><div class="label">Expired Statutory Certs</div></div>
-  </div>
+  <div class="section-title">Needs attention before Surveillance 2 <span class="count">Open work · click a card to open it</span></div>
+  <div id="ui-actions"></div>
 
-  <div class="section-title">Pending Works <span class="count">Before Surveillance 2</span></div>
-  <div class="panel glass">
-    <table>
-      <tr><th>Item</th><th>Area</th><th>Status</th></tr>
-      <tr><td class="strong">Upload the 13-Oct-2026 MRM agenda + minutes (Halcyon)</td><td>Clause 9.3</td><td><span class="badge high">Minutes to upload</span></td></tr>
-      <tr><td class="strong">Calibrate 2 pressure gauges at fire pump house</td><td>Clause 7.1.5</td><td><span class="badge high">Open — Hirushan</span></td></tr>
-      <tr><td class="strong">Collect ICSC calibration records (on payment)</td><td>Clause 7.1.5</td><td><span class="badge high">Awaiting payment</span></td></tr>
-      <tr><td class="strong"><a href="department-objectives.html" style="color:var(--teal);">Department objectives 2026–27 — approve draft (AI tools linked)</a></td><td>Clause 6.2</td><td><span class="badge high">Draft ready</span></td></tr>
-      <tr><td class="strong"><a href="statutory-certificates.html" style="color:var(--teal);">Act on IOSH 2026–27 findings: hearing protection, line lighting, petrol-filling ventilation</a></td><td>Clause 7.1.4</td><td><span class="badge high">Action plan needed</span></td></tr>
-    </table>
-  </div>
+  <div class="section-title">Next to expire <span class="count">Certificates and reports</span></div>
+  <div id="ui-expiring"></div>
 
   <div class="section-title">Surveillance 2 Focus Areas <span class="count">Not audited at SA1 — prepare first</span></div>
   <div class="panel glass">
+    <div style="font-size:13px;color:var(--text-mid);line-height:1.7;margin-bottom:12px;">Surveillance 1 (13-Oct-2025) audited System Management, Production, Quality &amp; Transit, HR and Maintenance. The processes below were not audited then, so they are the most likely to be sampled now. MRM, internal audit and NCRs are checked at every audit.</div>
     <table>
       <tr><th>Process</th><th>Owner</th><th>Evidence on the dashboard</th><th>Status</th></tr>
       <tr><td class="strong">Procurement / Supplier evaluation (8.4)</td><td>Shantha / Procurement</td><td><a href="clauses.html" style="color:var(--teal);">2026 evaluations — 18 suppliers</a></td><td><span class="badge high">On file — 5 fixes</span></td></tr>
@@ -588,7 +565,7 @@ td.strong { color: var(--text-hi); font-weight: 600; }
     <a class="quicklink glass" href="ncr-register.html">
       <div class="qi">🚩</div>
       <div class="qt">NCR Register</div>
-      <div class="qd">6 NCRs closed — bird contamination, delivery inspection, plus 4 from the IB Joint Audit.</div>
+      <div class="qd">7 NCRs closed — bird contamination, delivery inspection, vision testing, plus 4 from the IB Joint Audit.</div>
     </a>
     <a class="quicklink glass" href="mrm.html">
       <div class="qi">🗂️</div>
@@ -642,15 +619,6 @@ td.strong { color: var(--text-hi); font-weight: 600; }
   </div>
 </main>
 </div>
-<script>
-(function(){
-  var el=document.getElementById('days-to-audit'); if(!el) return;
-  var audit=new Date('2026-12-21T00:00:00+05:30');
-  var now=new Date();
-  var days=Math.ceil((audit-now)/86400000);
-  el.textContent = days>0 ? days : (days===0 ? 'Today' : 'Done');
-})();
-</script>
 <!-- ISO assistant (chat panel). Same block on every page. Answers come from the Apps Script web app below (free Gemini). -->
 <style>
 .iso-ai-btn{position:fixed;right:22px;bottom:22px;z-index:60;display:flex;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;border:1px solid rgba(94,230,207,.45);background:linear-gradient(135deg,rgba(94,230,207,.22),rgba(111,163,255,.18));color:var(--text-hi,#fff);font:600 13.5px/1 Inter,system-ui,sans-serif;cursor:pointer;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 8px 28px rgba(0,0,0,.45)}

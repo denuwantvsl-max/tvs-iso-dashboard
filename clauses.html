@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Clause 4–9 QMS Structure — TVS Lanka ISO Dashboard</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap');
 
 :root {
   --bg-0: #030509;
@@ -467,6 +466,9 @@ td.strong { color: var(--text-hi); font-weight: 600; }
 </style>
 <script src="gate.js"></script>
 <script src="i18n.js"></script>
+<link rel="stylesheet" href="ui.css"/>
+<script src="evidence.js"></script>
+<script src="ui.js"></script>
 </head>
 <body>
 <div class="bg-mesh"></div>
@@ -507,9 +509,13 @@ td.strong { color: var(--text-hi); font-weight: 600; }
     <div class="page-header">
       <div class="eyebrow">Quality Management System</div>
       <h1>Clause 4–9 QMS Structure</h1>
-      <div class="page-desc">The core ISO 9001:2015 clause structure — context, leadership, planning, support, operations, and performance evaluation.</div>
+      <div class="page-desc">The ISO 9001:2015 clauses 4 to 10. Pick a clause on the map to see what the auditor checks and our evidence for it, or open the Drive documents below.</div>
     </div>
 
+  <div class="section-title">Clause map <span class="count">Every ISO 9001 clause and its evidence · press Ctrl K to search</span></div>
+  <div id="ui-clausemap"></div>
+
+  <div class="section-title">Documents by clause <span class="count">Drive links</span></div>
   <div class="grid grid-2">
 
     <div class="cat-card glass">
@@ -674,13 +680,16 @@ td.strong { color: var(--text-hi); font-weight: 600; }
 
   </div>
 
-  <div class="section-title">Clause 8.4 — Supplier Evaluation 2026 <span class="count">18 suppliers · all approved (&gt;65%)</span></div>
+  <div class="section-title" id="sup">Clause 8.4 — Supplier Evaluation 2026 <span class="count">18 suppliers · all approved (&gt;65%)</span></div>
   <div class="panel glass">
     <div style="font-size:13px;color:var(--text-mid);line-height:1.7;margin-bottom:14px;">
       Evaluated per purchase order by Stores (Shantha) against TVS/QMS/SUP/03: Quality 60%, Punctuality, Credit, Price and
       Responsiveness 10% each. Above 65% = approved. Rating scale: A+ &gt;85 · A &gt;80 · B &gt;75 · C &gt;70 · D &gt;65.
     </div>
-    <table>
+    <div class="ui-h3"><span>Average score per supplier</span><small>Red line = 65% approval limit</small></div>
+    <div id="ui-suppliers"></div>
+    <details class="ui-more"><summary>Show the table with watch points</summary><div>
+    <table id="sup-table">
       <tr><th>Supplier</th><th>Type</th><th>Evaluations</th><th>Average %</th><th>Rating (by scale)</th><th>Watch point</th></tr>
       <tr><td class="strong">Internal Supplier CMB</td><td>Consumable</td><td>10</td><td>88.5</td><td><span class="badge medium">A+</span></td><td>—</td></tr>
       <tr><td class="strong">Advanced Barcode Technologies</td><td>Consumable</td><td>5</td><td>78.5</td><td><span class="badge medium">B</span></td><td>—</td></tr>
@@ -701,6 +710,7 @@ td.strong { color: var(--text-hi); font-weight: 600; }
       <tr><td class="strong">Ranga Equipment Supplier</td><td>Consumable</td><td>10</td><td>74.8</td><td><span class="badge high">C</span></td><td>Sheet says B · last 4 = 67 (quality 60)</td></tr>
       <tr><td class="strong">Auto Form (seats)</td><td>DVA</td><td>7</td><td>74.5</td><td><span class="badge high">C</span></td><td>Sheet says B · punctuality scored 0</td></tr>
     </table>
+    </div></details>
     <div class="alert warn" style="margin-top:16px;">
       <div>
         <div class="a-title">Fix before Surveillance 2 (Procurement is likely to be sampled)</div>

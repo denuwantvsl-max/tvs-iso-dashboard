@@ -61,7 +61,6 @@ Quick Access || ඉක්මන් ප්‍රවේශය
 9 sections || කොටස් 9
 Factory registration, environmental, fire & emergency, training — all current + superseded copies. || කර්මාන්තශාලා ලියාපදිංචිය, පරිසර, ගිනි සහ හදිසි අවස්ථා, පුහුණුව — වත්මන් සහ පැරණි පිටපත් සියල්ල.
 33 equipment examination reports from Mr. Asoka Peiris — forklifts, hoists, pressure vessels, machines. || Asoka Peiris මහතාගේ උපකරණ පරීක්ෂණ වාර්තා 33 — ෆෝක්ලිෆ්ට්, හොයිස්ට්, පීඩන භාජන, යන්ත්‍ර.
-6 NCRs closed — bird contamination, delivery inspection, plus 4 from the IB Joint Audit. || NCR 6ක් වසා දමා ඇත — කුරුලු දූෂණය, බෙදාහැරීමේ පරීක්ෂාව සහ IB ඒකාබද්ධ විගණනයේ 4ක්.
 Management Review Meeting minutes and the 13 overdue action items for the next MRM. || කළමනාකරණ සමාලෝචන රැස්වීම් වාර්තා සහ ඊළඟ MRM සඳහා කල් ඉකුත් වූ ක්‍රියාමාර්ග 13.
 Calibration reports — 2026 cycle completed by ICSC, records pending. || ක්‍රමාංකන වාර්තා — 2026 චක්‍රය ICSC විසින් අවසන් කරන ලදී, වාර්තා ලැබීමට ඇත.
 Clause 4–9 QMS || 4–9 වගන්ති QMS
@@ -614,6 +613,214 @@ Stage 2 (Nov 2024) || Stage 2 (2024 නොවැ.)
 SA1 (Oct 2025) || SA1 (2025 ඔක්.)
 SA2 (Dec 2026) || SA2 (2026 දෙසැ.)
 Clause 8.3, Clause 8.5.1(f) || වගන්තිය 8.3, වගන්තිය 8.5.1(f)
+7 NCRs closed — bird contamination, delivery inspection, vision testing, plus 4 from the IB Joint Audit. || NCR 7ක් වසා දමා ඇත — කුරුලු දූෂණය, බෙදාහැරීමේ පරීක්ෂාව, දෘෂ්ටි පරීක්ෂාව සහ IB ඒකාබද්ධ විගණනයේ 4ක්.
+Search || සොයන්න
+Projector mode || ප්‍රොජෙක්ටර් මාදිලිය
+Dark mode || අඳුරු මාදිලිය
+DAYS TO SA2 || SA2 ට දින
+AUDIT HELD || විගණනය පැවැත්විණි
+Evidence on file: || ගොනුවේ ඇති සාක්ෂි:
+Open the clause map || වගන්ති සිතියම විවෘත කරන්න
+Print summary || සාරාංශය මුද්‍රණය කරන්න
+Readiness by ISO clause || ISO වගන්ති අනුව සූදානම
+Click a clause to see its evidence || සාක්ෂි බැලීමට වගන්තියක් ක්ලික් කරන්න
+All evidence on file || සියලු සාක්ෂි ගොනුවේ ඇත
+Something still pending || යමක් තවමත් ඉතිරියි
+Worked out from the evidence list || සාක්ෂි ලැයිස්තුවෙන් ගණනය කළා
+Context || සන්දර්භය
+Leadership || නායකත්වය
+Planning || සැලසුම්කරණය
+Support || සහාය
+Operation || මෙහෙයුම්
+Evaluation || ඇගයීම
+Improvement || වැඩිදියුණු කිරීම
+Due || නියමිත දිනය
+in || තව
+days || දිනකින්
+Expired || කල් ඉකුත් වී ඇත
+Expires within 4 months || මාස 4ක් ඇතුළත කල් ඉකුත් වේ
+Records pending || වාර්තා ලැබීමට ඇත
+records pending || වාර්තා ලැබීමට ඇත
+Click a bar to open the document || ලේඛනය විවෘත කිරීමට තීරුවක් ක්ලික් කරන්න
+TODAY || අද
+Within the limit || සීමාව තුළ
+Outside the limit || සීමාවෙන් පිටත
+White mark = measured value || සුදු සලකුණ = මැනූ අගය
+ISO 9001:2015 clause map || ISO 9001:2015 වගන්ති සිතියම
+Pick a clause to see its evidence || සාක්ෂි බැලීමට වගන්තියක් තෝරන්න
+On file || ගොනුවේ ඇත
+No evidence || සාක්ෂි නැත
+Excluded || බැහැර කර ඇත
+Missing || නැත
+Evidence on file || ගොනුවේ ඇති සාක්ෂි
+Something pending || යමක් ඉතිරියි
+No evidence linked || සාක්ෂි සම්බන්ධ කර නැත
+Excluded from scope || විෂය පථයෙන් බැහැර
+What the auditor checks: || විගණකයා පරීක්ෂා කරන්නේ:
+Ask the ISO assistant || ISO සහායකගෙන් අසන්න
+about clause || වගන්තිය ගැන
+Not in the certified scope || සහතික කළ විෂය පථයේ නැත
+See the scope on the Audit History page || විෂය පථය විගණන ඉතිහාස පිටුවේ බලන්න
+No evidence linked yet || තවම සාක්ෂි සම්බන්ධ කර නැත
+Bureau Veritas audit || Bureau Veritas විගණනය
+A+ (above 85) || A+ (85ට වැඩි)
+A / B (75–85) || A / B (75–85)
+C / D (65–75) || C / D (65–75)
+65% approval limit || 65% අනුමත සීමාව
+Search documents, clauses, certificates… || ලේඛන, වගන්ති, සහතික සොයන්න…
+↑ ↓ to move · Enter to open · Esc to close || ↑ ↓ ගමන් කිරීමට · විවෘත කිරීමට Enter · වැසීමට Esc
+Searches every page and the evidence list || සියලු පිටු සහ සාක්ෂි ලැයිස්තුව සොයයි
+Still open before the audit: || විගණනයට පෙර තවම විවෘත:
+Nothing found. Try another word, or ask the ISO assistant. || කිසිවක් හමු නොවීය. වෙනත් වචනයක් උත්සාහ කරන්න, නැතහොත් ISO සහායකගෙන් අසන්න.
+Loading… || පූරණය වෙමින්…
+Open || විවෘතයි
+Fix list || නිවැරදි කිරීම් ලැයිස්තුව
+Results needed || ප්‍රතිඵල අවශ්‍යයි
+NCRs closed (incl. IB Joint Audit) || වසා දැමූ NCR (IB ඒකාබද්ධ විගණනය ඇතුළුව)
+Expired statutory certificates || කල් ඉකුත් වූ ව්‍යවස්ථාපිත සහතික
+Factory Engineer certificates valid || වලංගු කර්මාන්තශාලා ඉංජිනේරු සහතික
+Suppliers evaluated in 2026, all above 65% || 2026 දී ඇගයූ සැපයුම්කරුවන්, සියල්ල 65%ට වැඩි
+Needs attention before Surveillance 2 || අධීක්ෂණ විගණනය 2 ට පෙර අවධානය අවශ්‍යයි
+Open work · click a card to open it || විවෘත වැඩ · විවෘත කිරීමට කාඩ්පතක් ක්ලික් කරන්න
+Next to expire || ඊළඟට කල් ඉකුත් වන්නේ
+Certificates and reports || සහතික සහ වාර්තා
+Surveillance 1 (13-Oct-2025) audited System Management, Production, Quality & Transit, HR and Maintenance. The processes below were not audited then, so they are the most likely to be sampled now. MRM, internal audit and NCRs are checked at every audit. || අධීක්ෂණ විගණනය 1 (2025-ඔක්-13) පද්ධති කළමනාකරණය, නිෂ්පාදනය, තත්ත්ව සහ ප්‍රවාහනය, මානව සම්පත් සහ නඩත්තුව විගණනය කළේය. පහත ක්‍රියාවලි එවිට විගණනය නොකළ නිසා දැන් සාම්පල ලෙස තෝරා ගැනීමට වැඩි ඉඩක් ඇත. MRM, අභ්‍යන්තර විගණනය සහ NCR සෑම විගණනයකදීම පරීක්ෂා කෙරේ.
+Upload the 13-Oct-2026 MRM agenda + minutes (Halcyon) || 2026-ඔක්-13 MRM න්‍යාය පත්‍රය සහ වාර්තාව උඩුගත කරන්න (Halcyon)
+Act on IOSH 2026–27 findings: hearing protection, line lighting, petrol-filling ventilation || IOSH 2026–27 සොයාගැනීම් මත ක්‍රියා කරන්න: ශ්‍රවණ ආරක්ෂාව, රේඛා ආලෝකය, පෙට්‍රල් පිරවීමේ වාතාශ්‍රය
+Calibrate 2 pressure gauges at the fire pump house || ගිනි පොම්ප නිවසේ පීඩන මානක 2 ක්‍රමාංකනය කරන්න
+Collect ICSC calibration records (on payment) || ICSC ක්‍රමාංකන වාර්තා ලබා ගන්න (ගෙවීමෙන් පසු)
+Department objectives 2026–27 — approve draft || දෙපාර්තමේන්තු අරමුණු 2026–27 — කෙටුම්පත අනුමත කරන්න
+Supplier evaluation files — 5 fixes || සැපයුම්කරු ඇගයීම් ගොනු — නිවැරදි කිරීම් 5
+Customer satisfaction results 2026 || පාරිභෝගික තෘප්තිය ප්‍රතිඵල 2026
+Plant Operations || කම්හල් මෙහෙයුම්
+EPL — Environmental Protection Licence || EPL — පාරිසරික ආරක්ෂණ බලපත්‍රය
+Annual Fire Cover || වාර්ෂික ගිනි ආවරණය
+Certificate of Registration || ලියාපදිංචි සහතිකය
+Factory Engineer — 22 items || කර්මාන්තශාලා ඉංජිනේරු — අයිතම 22
+Factory Engineer — 11 items || කර්මාන්තශාලා ඉංජිනේරු — අයිතම 11
+IOSH Environmental Monitoring || IOSH පාරිසරික අධීක්ෂණය
+IOSH Generator Flue Gas || IOSH ජනක යන්ත්‍ර දුම් වායුව
+Calibration — ICSC 2026 cycle || ක්‍රමාංකනය — ICSC 2026 චක්‍රය
+apply for renewal a month before || මාසයකට පෙර අලුත් කිරීමට අයදුම් කරන්න
+Central Environmental Authority · B21590 || මධ්‍යම පරිසර අධිකාරිය · B21590
+Pressure, forklifts, pumps, generator, lifts, machines || පීඩන, ෆෝක්ලිෆ්ට්, පොම්ප, ජනක යන්ත්‍රය, ලිෆ්ට්, යන්ත්‍ර
+Hoists and lifting platforms || එසවුම් සහ එසවුම් වේදිකා
+Dust · heat · lighting · noise · air || දූවිලි · තාපය · ආලෝකය · ශබ්දය · වාතය
+250 kVA diesel generator || 250 kVA ඩීසල් ජනක යන්ත්‍රය
+Records issued on payment || ගෙවීමෙන් පසු වාර්තා නිකුත් කෙරේ
+Workplace noise (highest) || සේවා ස්ථාන ශබ්දය (ඉහළම)
+Lighting — main assembly line (best spot) || ආලෝකය — ප්‍රධාන එකලස් රේඛාව (හොඳම ස්ථානය)
+Indoor air — VOC at petrol filling || ගෘහස්ථ වාතය — පෙට්‍රල් පිරවීමේ VOC
+Respirable dust (highest) || ආශ්වාස කළ හැකි දූවිලි (ඉහළම)
+Generator NOx || ජනක යන්ත්‍ර NOx
+Generator CO || ජනක යන්ත්‍ර CO
+Generator smoke opacity || ජනක යන්ත්‍ර දුම් පාරාන්ධතාව
+Boundary noise, day (highest) || මායිම් ශබ්දය, දිවා (ඉහළම)
+Main line RH/LH-7 · limit for an 8-hour day || ප්‍රධාන රේඛාව RH/LH-7 · පැය 8 දිනක සීමාව
+Assembly lines need 500–750 lux || එකලස් රේඛාවලට lux 500–750 අවශ්‍යයි
+IOSH: improve ventilation || IOSH: වාතාශ්‍රය වැඩි දියුණු කරන්න
+Rework area || ප්‍රතිකර්ම ප්‍රදේශය
+Mean of 2 tests || පරීක්ෂණ 2ක සාමාන්‍යය
+Standby generator limit || සූදානම් ජනක යන්ත්‍ර සීමාව
+Industrial area day limit || කාර්මික ප්‍රදේශ දිවා සීමාව
+Vision testing NCR || දෘෂ්ටි පරීක්ෂණ NCR
+NCR 01 bird contamination || NCR 01 කුරුලු දූෂණය
+Surveillance 1 || අධීක්ෂණ විගණනය 1
+Surveillance 2 || අධීක්ෂණ විගණනය 2
+NCR 03–06 (IB audit) || NCR 03–06 (IB විගණනය)
+NCR 02 delivery job card || NCR 02 බෙදාහැරීමේ රැකියා කාඩ්පත
+closed || වසා ඇත
+raised || ඉදිරිපත් විය
+all 4 closed 20–30 Apr || 4ම අප්‍රේල් 20–30 වසා ඇත
+Compliance timeline || අනුකූලතා කාලරේඛාව
+How long each certificate and report stays valid || එක් එක් සහතිකය සහ වාර්තාව කොපමණ කලක් වලංගුද
+Certificates || සහතික
+Current and superseded copies || වත්මන් සහ පැරණි පිටපත්
+Show the results table || ප්‍රතිඵල වගුව පෙන්වන්න
+Central Environmental Authority · valid to 22-Mar-2027 || මධ්‍යම පරිසර අධිකාරිය · 2027-මාර්-22 දක්වා වලංගුයි
+Horana Urban Council · valid to 26-Mar-2027 || හොරණ නගර සභාව · 2027-මාර්-26 දක්වා වලංගුයි
+Clause map || වගන්ති සිතියම
+Every ISO 9001 clause and its evidence · press Ctrl K to search || සෑම ISO 9001 වගන්තියක්ම සහ එහි සාක්ෂි · සෙවීමට Ctrl K ඔබන්න
+Documents by clause || වගන්ති අනුව ලේඛන
+Drive links || Drive සබැඳි
+The ISO 9001:2015 clauses 4 to 10. Pick a clause on the map to see what the auditor checks and our evidence for it, or open the Drive documents below. || ISO 9001:2015 වගන්ති 4 සිට 10 දක්වා. විගණකයා පරීක්ෂා කරන දේ සහ අපගේ සාක්ෂි බැලීමට සිතියමේ වගන්තියක් තෝරන්න, නැතහොත් පහත Drive ලේඛන විවෘත කරන්න.
+Average score per supplier || සැපයුම්කරු අනුව සාමාන්‍ය ලකුණු
+Red line = 65% approval limit || රතු රේඛාව = 65% අනුමත සීමාව
+Show the table with watch points || අවධානය යොමු කළ යුතු කරුණු සහිත වගුව පෙන්වන්න
+From the first NCR to Surveillance 2 || පළමු NCR සිට අධීක්ෂණ විගණනය 2 දක්වා
+🧯 Fire, Pump & Power Systems || 🧯 ගිනි, පොම්ප සහ බල පද්ධති
+4 items || අයිතම 4
+13 items || අයිතම 13
+Understanding the organization and its context || ආයතනය සහ එහි සන්දර්භය අවබෝධ කර ගැනීම
+Needs and expectations of interested parties || උනන්දුවක් දක්වන පාර්ශ්වවල අවශ්‍යතා සහ අපේක්ෂා
+Scope of the QMS || QMS විෂය පථය
+QMS and its processes || QMS සහ එහි ක්‍රියාවලි
+Leadership and commitment || නායකත්වය සහ කැපවීම
+Quality policy || තත්ත්ව ප්‍රතිපත්තිය
+Roles, responsibilities and authorities || භූමිකා, වගකීම් සහ බලතල
+Actions to address risks and opportunities || අවදානම් සහ අවස්ථා ආමන්ත්‍රණය කිරීමේ ක්‍රියා
+Quality objectives and planning to achieve them || තත්ත්ව අරමුණු සහ ඒවා සාක්ෂාත් කර ගැනීමේ සැලසුම්
+Planning of changes || වෙනස්කම් සැලසුම් කිරීම
+Infrastructure || යටිතල පහසුකම්
+Environment for the operation of processes || ක්‍රියාවලි මෙහෙයුම් සඳහා පරිසරය
+Monitoring and measuring resources || අධීක්ෂණ සහ මිනුම් සම්පත්
+Competence || නිපුණතාව
+Awareness || දැනුවත්භාවය
+Communication || සන්නිවේදනය
+Documented information || ලේඛනගත තොරතුරු
+Operational planning and control || මෙහෙයුම් සැලසුම් සහ පාලනය
+Requirements for products and services || නිෂ්පාදන සහ සේවා සඳහා අවශ්‍යතා
+Design and development || නිර්මාණය සහ සංවර්ධනය
+Control of externally provided processes, products and services || බාහිරව සපයන ක්‍රියාවලි, නිෂ්පාදන සහ සේවා පාලනය
+Production and service provision || නිෂ්පාදනය සහ සේවා සැපයීම
+Release of products and services || නිෂ්පාදන සහ සේවා නිදහස් කිරීම
+Control of nonconforming outputs || නොගැළපෙන ප්‍රතිදාන පාලනය
+Monitoring, measurement, analysis and evaluation || අධීක්ෂණය, මිනුම්, විශ්ලේෂණය සහ ඇගයීම
+Internal audit || අභ්‍යන්තර විගණනය
+Management review || කළමනාකරණ සමාලෝචනය
+Improvement — general || වැඩිදියුණු කිරීම — සාමාන්‍ය
+Nonconformity and corrective action || නොගැළපීම සහ නිවැරදි කිරීමේ ක්‍රියා
+Continual improvement || අඛණ්ඩ වැඩිදියුණු කිරීම
+Internal and external issues are identified and reviewed. || අභ්‍යන්තර සහ බාහිර ගැටලු හඳුනාගෙන සමාලෝචනය කර ඇත.
+Interested parties, their requirements (including legal ones) and how they are monitored. || උනන්දුවක් දක්වන පාර්ශ්ව, ඔවුන්ගේ අවශ්‍යතා (නීතිමය ඒවා ඇතුළුව) සහ ඒවා අධීක්ෂණය කරන ආකාරය.
+Scope statement, sites, and justified exclusions. || විෂය පථ ප්‍රකාශය, ස්ථාන සහ සාධාරණීකරණය කළ බැහැර කිරීම්.
+Process map / flows with inputs, outputs, owners and measures. || ආදාන, ප්‍රතිදාන, හිමිකරුවන් සහ මිනුම් සහිත ක්‍රියාවලි සිතියම / ප්‍රවාහ.
+Top management takes part: management review, resources, quality team. || ඉහළ කළමනාකාරිත්වය සහභාගී වේ: කළමනාකරණ සමාලෝචනය, සම්පත්, තත්ත්ව කණ්ඩායම.
+Signed policy, communicated and understood by staff. || අත්සන් කළ ප්‍රතිපත්තිය, කාර්ය මණ්ඩලයට සන්නිවේදනය කර අවබෝධ කර ඇත.
+Organization chart, job descriptions, named teams. || ආයතන සටහන, රැකියා විස්තර, නම් කළ කණ්ඩායම්.
+Risk and opportunity register with actions and review. || ක්‍රියා සහ සමාලෝචනය සහිත අවදානම් සහ අවස්ථා ලේඛනය.
+Measurable objectives per function, monitored, with results. || එක් එක් අංශයට මැනිය හැකි අරමුණු, අධීක්ෂණය කර, ප්‍රතිඵල සමඟ.
+Changes to the QMS are planned and controlled. || QMS වෙනස්කම් සැලසුම් කර පාලනය කෙරේ.
+Buildings, equipment and utilities are maintained and certified. || ගොඩනැගිලි, උපකරණ සහ උපයෝගිතා නඩත්තු කර සහතික කර ඇත.
+Workplace conditions (noise, light, air, heat) measured and acted on. || සේවා ස්ථාන තත්ත්වයන් (ශබ්දය, ආලෝකය, වාතය, තාපය) මැන ක්‍රියා කර ඇත.
+Instruments calibrated, identified, records on file. || උපකරණ ක්‍රමාංකනය කර, හඳුනාගෙන, වාර්තා ගොනුවේ ඇත.
+Required competence, training records, skill matrix, effectiveness. || අවශ්‍ය නිපුණතා, පුහුණු වාර්තා, කුසලතා න්‍යාසය, සඵලතාව.
+Staff know the policy, objectives and their contribution. || කාර්ය මණ්ඩලය ප්‍රතිපත්තිය, අරමුණු සහ ඔවුන්ගේ දායකත්වය දනී.
+What, when, with whom and how the QMS communicates. || QMS සන්නිවේදනය කරන්නේ කුමක්ද, කවදාද, කා සමඟද සහ කෙසේද.
+Master lists, document control, obsolete documents. || ප්‍රධාන ලැයිස්තු, ලේඛන පාලනය, යල් පැන ගිය ලේඛන.
+Processes planned with criteria; emergency arrangements. || නිර්ණායක සහිතව සැලසුම් කළ ක්‍රියාවලි; හදිසි සැලසුම්.
+Customer requirements reviewed before commitment. || බැඳීමට පෙර පාරිභෝගික අවශ්‍යතා සමාලෝචනය කෙරේ.
+Excluded: TVS Lanka assembles, it does not design. || බැහැර කර ඇත: TVS ලංකා එකලස් කරයි, නිර්මාණය නොකරයි.
+Supplier selection criteria, evaluations, approved list, action on poor performers. || සැපයුම්කරු තේරීමේ නිර්ණායක, ඇගයීම්, අනුමත ලැයිස්තුව, දුර්වල අයට ක්‍රියාමාර්ග.
+Controlled production, validation, identification, preservation. || පාලිත නිෂ්පාදනය, වලංගු කිරීම, හඳුනාගැනීම, සංරක්ෂණය.
+Inspection before delivery, release records. || බෙදාහැරීමට පෙර පරීක්ෂාව, නිදහස් කිරීමේ වාර්තා.
+Nonconforming items identified, handled and recorded. || නොගැළපෙන අයිතම හඳුනාගෙන, හසුරුවා, වාර්තා කර ඇත.
+Customer satisfaction, monitoring results, analysis. || පාරිභෝගික තෘප්තිය, අධීක්ෂණ ප්‍රතිඵල, විශ්ලේෂණය.
+Audit programme, auditors, reports and follow-up. || විගණන වැඩසටහන, විගණකයින්, වාර්තා සහ පසු විපරම.
+Yearly review with all required inputs and outputs, minutes. || අවශ්‍ය සියලු ආදාන සහ ප්‍රතිදාන සහිත වාර්ෂික සමාලෝචනය, වාර්තාව.
+Opportunities for improvement are acted on. || වැඩිදියුණු කිරීමේ අවස්ථා මත ක්‍රියා කෙරේ.
+Root cause, corrective action, effectiveness, records. || මූල හේතුව, නිවැරදි කිරීමේ ක්‍රියා, සඵලතාව, වාර්තා.
+Evidence the QMS keeps getting better. || QMS දිගටම වැඩිදියුණු වන බවට සාක්ෂි.
+Not linked on the dashboard yet — add the signed copy || තවම උපකරණ පුවරුවට සම්බන්ධ කර නැත — අත්සන් කළ පිටපත එක් කරන්න
+Drive folder is marked “to be updated” || Drive ෆෝල්ඩරය “යාවත්කාලීන කළ යුතු” ලෙස සලකුණු කර ඇත
+Not linked on the dashboard yet || තවම උපකරණ පුවරුවට සම්බන්ධ කර නැත
+Draft waiting for MR approval || කෙටුම්පත MR අනුමැතිය සඳහා රැඳී සිටී
+Recommended by IOSH — not done yet || IOSH නිර්දේශ කළා — තවම කර නැත
+Issued after payment || ගෙවීමෙන් පසු නිකුත් කෙරේ
+Still to be calibrated || තවම ක්‍රමාංකනය කළ යුතුයි
+Shantha — before SA2 || ශාන්ත — SA2 ට පෙර
+Sales — 2026 results needed || විකුණුම් — 2026 ප්‍රතිඵල අවශ්‍යයි
+To be drafted with Halcyon and uploaded || Halcyon සමඟ කෙටුම්පත් කර උඩුගත කළ යුතුයි
 `;
 
   var DICT = {};

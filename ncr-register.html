@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Non-Conformance Register — TVS Lanka ISO Dashboard</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap');
 
 :root {
   --bg-0: #030509;
@@ -467,6 +466,9 @@ td.strong { color: var(--text-hi); font-weight: 600; }
 </style>
 <script src="gate.js"></script>
 <script src="i18n.js"></script>
+<link rel="stylesheet" href="ui.css"/>
+<script src="evidence.js"></script>
+<script src="ui.js"></script>
 </head>
 <body>
 <div class="bg-mesh"></div>
@@ -571,7 +573,7 @@ td.strong { color: var(--text-hi); font-weight: 600; }
     </a>
         <a class="doc-row" href="https://drive.google.com/file/d/1lOPycDqyWLDHf2R3DsajinrVYKlKkau_/view" target="_blank">
       <div><div class="name">NCR 03 — Download Word (.docx, editable)</div><div class="meta">Open with Word after downloading — Drive preview may distort tables</div></div>
-      <div style="display:flex;align-items:center;gap:10px;"><span class="tag folder">Folder</span><span class="arrow">↗</span></div>
+      <div style="display:flex;align-items:center;gap:10px;"><span class="tag word">Word</span><span class="arrow">↗</span></div>
     </a>
       </div>
     </div>
@@ -592,7 +594,7 @@ td.strong { color: var(--text-hi); font-weight: 600; }
     </a>
         <a class="doc-row" href="https://drive.google.com/file/d/1DRM9tFW5xsvZlRQBAxD7iUsL_CnnXOzj/view" target="_blank">
       <div><div class="name">NCR 04 — Download Word (.docx, editable)</div><div class="meta">Open with Word after downloading — Drive preview may distort tables</div></div>
-      <div style="display:flex;align-items:center;gap:10px;"><span class="tag folder">Folder</span><span class="arrow">↗</span></div>
+      <div style="display:flex;align-items:center;gap:10px;"><span class="tag word">Word</span><span class="arrow">↗</span></div>
     </a>
       </div>
     </div>
@@ -614,7 +616,7 @@ td.strong { color: var(--text-hi); font-weight: 600; }
     </a>
         <a class="doc-row" href="https://drive.google.com/file/d/1K31neBfwREoHI7QYKquhExthvi2n7TST/view" target="_blank">
       <div><div class="name">NCR 05 — Download Word (.docx, editable)</div><div class="meta">Open with Word after downloading — Drive preview may distort tables</div></div>
-      <div style="display:flex;align-items:center;gap:10px;"><span class="tag folder">Folder</span><span class="arrow">↗</span></div>
+      <div style="display:flex;align-items:center;gap:10px;"><span class="tag word">Word</span><span class="arrow">↗</span></div>
     </a>
       </div>
     </div>
@@ -636,7 +638,7 @@ td.strong { color: var(--text-hi); font-weight: 600; }
     </a>
         <a class="doc-row" href="https://drive.google.com/file/d/18U1NhiLgg5TlPjv6HXwZBZ5v_em51lEQ/view" target="_blank">
       <div><div class="name">NCR 06 — Download Word (.docx, editable)</div><div class="meta">Open with Word after downloading — Drive preview may distort tables</div></div>
-      <div style="display:flex;align-items:center;gap:10px;"><span class="tag folder">Folder</span><span class="arrow">↗</span></div>
+      <div style="display:flex;align-items:center;gap:10px;"><span class="tag word">Word</span><span class="arrow">↗</span></div>
     </a>
       </div>
     </div>
@@ -651,7 +653,7 @@ td.strong { color: var(--text-hi); font-weight: 600; }
     </a>
       <a class="doc-row" href="https://drive.google.com/file/d/17UbVcaCs1x7KFYFs5zcgzZt3RU-ohuL0/view" target="_blank">
       <div><div class="name">Source: IB Audit Sri Lanka — Assembly Unit (TVSM presentation)</div><div class="meta">Auditors: L Giri, B Muthuraj, Kishor S</div></div>
-      <div style="display:flex;align-items:center;gap:10px;"><span class="tag folder">Folder</span><span class="arrow">↗</span></div>
+      <div style="display:flex;align-items:center;gap:10px;"><span class="tag file">File</span><span class="arrow">↗</span></div>
     </a>
     </div>
   </div>
@@ -670,8 +672,9 @@ td.strong { color: var(--text-hi); font-weight: 600; }
     </div>
   </div>
 
-  <div class="section-title">NCR Timeline</div>
-  <div class="panel glass">
+  <div class="section-title">NCR Timeline <span class="count">From the first NCR to Surveillance 2</span></div>
+  <div class="panel glass" id="ui-ncrline"></div>
+  <div class="panel glass" style="margin-top:18px;">
     <table>
       <tr><th>NCR</th><th>Clause</th><th>Raised</th><th>Closed</th><th>Status</th></tr>
       <tr><td class="strong">NCR 01</td><td>8.5.4 — Preservation</td><td>2025.09.26</td><td>2026.03.20</td><td><span class="badge medium">Closed</span></td></tr>
