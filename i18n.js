@@ -324,6 +324,38 @@ EPL — TVS Lanka 2026–2027 || EPL — TVS ලංකා 2026–2027
 Central Environmental Authority || මධ්‍යම පරිසර අධිකාරිය
 EPL 2025 (superseded) || EPL 2025 (පැරණි)
 Kept for audit trail || විගණන සාක්ෂි සඳහා තබා ඇත
+IOSH Environmental Monitoring 2026–27 || IOSH පාරිසරික අධීක්ෂණය 2026–27
+Dust, heat, lighting, noise, indoor air · tested 14-Oct-2026 · valid to 13-Oct-2027 || දූවිලි, තාපය, ආලෝකය, ශබ්දය, ගෘහස්ථ වාතය · පරීක්ෂා කළේ 2026-ඔක්-14 · 2027-ඔක්-13 දක්වා වලංගුයි
+IOSH Generator Flue Gas Emission 2026–27 || IOSH ජනක යන්ත්‍ර දුම් වායු විමෝචනය 2026–27
+250 kVA diesel generator · tested 14-Oct-2026 · valid to 13-Oct-2027 · within limits || 250 kVA ඩීසල් ජනක යන්ත්‍රය · පරීක්ෂා කළේ 2026-ඔක්-14 · 2027-ඔක්-13 දක්වා වලංගුයි · සීමාවන් තුළ
+IOSH Boundary Noise Levels 2026–27 || IOSH මායිම් ශබ්ද මට්ටම් 2026–27
+6 boundary points · tested 14-Oct-2026 · within limits || මායිම් ස්ථාන 6ක් · පරීක්ෂා කළේ 2026-ඔක්-14 · සීමාවන් තුළ
+NIOSH Environmental Monitoring — previous records || NIOSH පාරිසරික අධීක්ෂණය — පෙර වාර්තා
+IOSH Monitoring Reports 2026–2027 || IOSH අධීක්ෂණ වාර්තා 2026–2027
+IOSH Monitoring 2026–27 — Results || IOSH අධීක්ෂණය 2026–27 — ප්‍රතිඵල
+Tested 14-Oct-2026 · valid to 13-Oct-2027 || පරීක්ෂා කළේ 2026-ඔක්-14 · 2027-ඔක්-13 දක්වා වලංගුයි
+Test || පරීක්ෂණය
+Result || ප්‍රතිඵලය
+Limit || සීමාව
+Respirable dust || ආශ්වාස කළ හැකි දූවිලි
+Heat stress (WBGT) || තාප ආතතිය (WBGT)
+ACGIH screening criteria || ACGIH පරීක්ෂණ නිර්ණායක
+Generator flue gas || ජනක යන්ත්‍ර දුම් වායුව
+Boundary noise (day) || මායිම් ශබ්දය (දිවා)
+Noise Control Regulations 1996 || 1996 ශබ්ද පාලන රෙගුලාසි
+Workplace noise || සේවා ස්ථාන ශබ්දය
+Main line up to 99 dBA, chassis dynamometer up to 91.7 dBA || ප්‍රධාන රේඛාව 99 dBA දක්වා, චැසි ඩයිනමෝමීටරය 91.7 dBA දක්වා
+85 dBA (8 h) || 85 dBA (පැය 8)
+Lighting || ආලෝකය
+Main assembly line 169 – 238 lux, engine sub-assembly 144 – 171 lux || ප්‍රධාන එකලස් රේඛාව lux 169 – 238, එන්ජින් උප එකලස lux 144 – 171
+Indoor air (VOC) || ගෘහස්ථ වාතය (VOC)
+59 ppm at petrol filling (SKD) || පෙට්‍රල් පිරවීමේදී 59 ppm (SKD)
+Improve ventilation || වාතාශ්‍රය වැඩි දියුණු කරන්න
+Within limit || සීමාව තුළ
+Action needed || ක්‍රියාමාර්ග අවශ්‍යයි
+IOSH recommendations: mark hearing protection zones, issue and enforce ear protection, start a hearing conservation programme with audiometric tests; improve and add task lighting on the assembly line; improve ventilation at petrol filling. || IOSH නිර්දේශ: ශ්‍රවණ ආරක්ෂණ කලාප සලකුණු කරන්න, කන් ආරක්ෂක ලබා දී පැළඳීම තහවුරු කරන්න, ශ්‍රවණ පරීක්ෂණ සහිත ශ්‍රවණ සංරක්ෂණ වැඩසටහනක් අරඹන්න; එකලස් රේඛාවේ ආලෝකය වැඩි කර කාර්ය ආලෝක එක් කරන්න; පෙට්‍රල් පිරවීමේ ස්ථානයේ වාතාශ්‍රය වැඩි දියුණු කරන්න.
+Act on IOSH 2026–27 findings: hearing protection, line lighting, petrol-filling ventilation || IOSH 2026–27 සොයාගැනීම් මත ක්‍රියා කරන්න: ශ්‍රවණ ආරක්ෂාව, රේඛා ආලෝකය, පෙට්‍රල් පිරවීමේ වාතාශ්‍රය
+Action plan needed || ක්‍රියාකාරී සැලැස්මක් අවශ්‍යයි
 🧯 Fire & Emergency || 🧯 ගිනි සහ හදිසි අවස්ථා
 Annual Fire Cover 2026–2027 || වාර්ෂික ගිනි ආවරණය 2026–2027
 Horana Urban Council || හොරණ නගර සභාව
