@@ -821,6 +821,21 @@ Still to be calibrated || තවම ක්‍රමාංකනය කළ යු
 Shantha — before SA2 || ශාන්ත — SA2 ට පෙර
 Sales — 2026 results needed || විකුණුම් — 2026 ප්‍රතිඵල අවශ්‍යයි
 To be drafted with Halcyon and uploaded || Halcyon සමඟ කෙටුම්පත් කර උඩුගත කළ යුතුයි
+Quality Policy (TVS/QMS/P, effective 10-Jan-2024) || තත්ත්ව ප්‍රතිපත්තිය (TVS/QMS/P, 2024-ජන-10 සිට)
+In Quality Manual section 5 (QMS-M-05) || තත්ත්ව අත්පොතේ 5 කොටසේ (QMS-M-05)
+Risk and opportunity register — Context Analysis 2025 (TVS/QMS/CA/01) || අවදානම් සහ අවස්ථා ලේඛනය — සන්දර්භ විශ්ලේෂණය 2025 (TVS/QMS/CA/01)
+Probability × impact scoring with mitigation plans || සම්භාවිතාව × බලපෑම ලකුණු සහ අවම කිරීමේ සැලසුම්
+Quality Manual section 6 — risks, objectives, changes (QMS-M-06) || තත්ත්ව අත්පොතේ 6 කොටස — අවදානම්, අරමුණු, වෙනස්කම් (QMS-M-06)
+How changes are planned — Quality Manual 6.3 (QMS-M-06) || වෙනස්කම් සැලසුම් කරන ආකාරය — තත්ත්ව අත්පොත 6.3 (QMS-M-06)
+Changes are decided and recorded in the MRM || වෙනස්කම් MRM හි තීරණය කර වාර්තා කෙරේ
+Example: scrap area moved away from petrol filling (NCR 05, 15-Mar-2026) || උදාහරණය: සීරීම් ප්‍රදේශය පෙට්‍රල් පිරවීමෙන් ඉවත් කළා (NCR 05, 2026-මාර්-15)
+How awareness is given — Quality Manual 7.3 (QMS-M-07) || දැනුවත් කරන ආකාරය — තත්ත්ව අත්පොත 7.3 (QMS-M-07)
+ISO 9001 awareness test paper (TVS/QMS/TR/01) || ISO 9001 දැනුවත්භාව පරීක්ෂණ පත්‍රය (TVS/QMS/TR/01)
+Blank template || හිස් ආකෘතිය
+Completed awareness tests or attendance sheets || සම්පූර්ණ කළ දැනුවත්භාව පරීක්ෂණ හෝ පැමිණීමේ පත්‍ර
+None found in Drive — run a short session and keep the sheets || Drive හි කිසිවක් හමු නොවීය — කෙටි සැසියක් පවත්වා පත්‍ර තබා ගන්න
+Quality policy awareness session — keep test papers and attendance || තත්ත්ව ප්‍රතිපත්ති දැනුවත් කිරීමේ සැසිය — පරීක්ෂණ පත්‍ර සහ පැමිණීම තබා ගන්න
+No records || වාර්තා නැත
 `;
 
   var DICT = {};
