@@ -455,7 +455,47 @@ Digital / AI tools now in use || දැනට භාවිතා වන ඩි�
 Draft || කෙටුම්පත
 Keep: recruitment within 14 days. || පවත්වා ගන්න: දින 14ක් ඇතුළත බඳවා ගැනීම.
 Add: || එක් කරන්න:
-100% of new assembly hires pass the SPARK entry exam (70% or more) before line assignment; 6-monthly SPARK skill evaluation for existing staff. || නව එකලස් කිරීමේ සේවකයින්ගෙන් 100% ක් පේළියට පත් කිරීමට පෙර SPARK ප්‍රවේශ විභාගය (70% හෝ ඊට වැඩි) සමත් වීම; පවතින කාර්ය මණ්ඩලය සඳහා මාස 6කට වරක් SPARK කුසලතා ඇගයීම.
+100% of new assembly hires pass the SPARK entry exam (70% or more) before line assignment; 100% of assembly staff skill-assessed in SPARK at least once a year. Reviewed once a year. || නව එකලස් කිරීමේ සේවකයින්ගෙන් 100% ක් පේළියට පත් කිරීමට පෙර SPARK ප්‍රවේශ විභාගය (70% හෝ ඊට වැඩි) සමත් වීම; එකලස් කිරීමේ සේවකයින් 100% ක් අවම වශයෙන් වසරකට වරක් SPARK හි කුසලතා ඇගයීමට ලක් කිරීම. වසරකට වරක් සමාලෝචනය කෙරේ.
+2024 objective — status || 2024 අරමුණ — තත්ත්වය
+Closing. Result Apr–Aug 2024: 14.6 days average, 4 of 7 requisitions within 14 days. Later records are to be supplied by HR (see the SPARK section below). || වසා දමමින් පවතී. 2024 අප්‍රේල්–අගෝස්තු ප්‍රතිඵලය: සාමාන්‍යය දින 14.6, ඉල්ලීම් 7න් 4ක් දින 14ක් ඇතුළත. පසු වාර්තා HR විසින් ලබා දිය යුතුය (පහත SPARK කොටස බලන්න).
+HR objective — SPARK: current condition and pending work || HR අරමුණ — SPARK: වත්මන් තත්ත්වය සහ ඉතිරි වැඩ
+For the meeting || රැස්වීම සඳහා
+New objective (draft) || නව අරමුණ (කෙටුම්පත)
+Recruitment within 14 days (kept). 100% of new assembly hires pass the SPARK entry exam (70% or more) before line assignment. 100% of assembly staff skill-assessed in SPARK at least once a year. || දින 14ක් ඇතුළත බඳවා ගැනීම (පවත්වා ගනී). නව එකලස් කිරීමේ සේවකයින්ගෙන් 100% ක් පේළියට පත් කිරීමට පෙර SPARK ප්‍රවේශ විභාගය (70% හෝ ඊට වැඩි) සමත් වීම. එකලස් කිරීමේ සේවකයින් 100% ක් අවම වශයෙන් වසරකට වරක් SPARK හි කුසලතා ඇගයීමට ලක් කිරීම.
+Review period || සමාලෝචන කාලය
+Once a year, at the Management Review Meeting. || වසරකට වරක්, කළමනාකරණ සමාලෝචන රැස්වීමේදී.
+Why SPARK || SPARK ඇයි
+Recruiting fast does not show whether the person can do the job. SPARK gives a scored skill record before line assignment. It also answers the Stage 2 (Nov 2024) minor NC on clause 7.2 Competence. || වේගයෙන් බඳවා ගැනීමෙන් පුද්ගලයාට රැකියාව කළ හැකිදැයි නොපෙනේ. පේළියට පත් කිරීමට පෙර ලකුණු කළ කුසලතා වාර්තාවක් SPARK මගින් ලැබේ. එය 7.2 නිපුණතා වගන්තිය පිළිබඳ Stage 2 (2024 නොවැ.) සුළු NC එකටද පිළිතුරු දෙයි.
+Current condition || වත්මන් තත්ත්වය
+The SPARK entry exam is live (since Sep 2026). The skill assessment and the skill matrix are built (Oct 2026). || SPARK ප්‍රවේශ විභාගය ක්‍රියාත්මකයි (2026 සැප්. සිට). කුසලතා ඇගයීම සහ කුසලතා න්‍යාසය සකසා ඇත (2026 ඔක්.).
+The SPARK test has been run with Galhena's team. Galhena has more to work on. The final SPARK work follows once that is complete. || SPARK පරීක්ෂණය ගල්හේන ගේ කණ්ඩායම සමඟ පවත්වා ඇත. ගල්හේනට තවත් කළ යුතු වැඩ ඇත. ඒවා අවසන් වූ පසු අවසාන SPARK වැඩ කෙරේ.
+Old objective (recruitment within 14 days): 14.6 days average in Apr–Aug 2024. Records after Aug 2024 are still to be supplied by HR. || පැරණි අරමුණ (දින 14ක් ඇතුළත බඳවා ගැනීම): 2024 අප්‍රේල්–අගෝස්තු සාමාන්‍යය දින 14.6. 2024 අගෝස්තුවට පසු වාර්තා තවමත් HR විසින් ලබා දිය යුතුය.
+How we monitor || අපි නිරීක්ෂණය කරන ආකාරය
+Recruitment KPI sheet (days per requisition), SPARK results sheet and skill matrix, MiHCM reports. Checked monthly by HR, reviewed once a year at the MRM. || බඳවා ගැනීමේ KPI පත්‍රය (ඉල්ලීමකට දින ගණන), SPARK ප්‍රතිඵල පත්‍රය සහ කුසලතා න්‍යාසය, MiHCM වාර්තා. HR විසින් මාසිකව පරීක්ෂා කර, වසරකට වරක් MRM හිදී සමාලෝචනය කෙරේ.
+🧑‍💼 Malindu — to do || 🧑‍💼 මලින්දු — කළ යුතු දේ
+🛠️ Galhena — to do || 🛠️ ගල්හේන — කළ යුතු දේ
+Proposed dates || යෝජිත දින
+Task || කාර්යය
+Due || නියමිත දිනය
+Send the completed Recruitment KPI sheet for Sep 2024 – Nov 2026 (same template), with the reason for every requisition over 14 days. || 2024 සැප්. – 2026 නොවැ. සඳහා සම්පූර්ණ කළ බඳවා ගැනීමේ KPI පත්‍රය (එම අච්චුවෙන්) එවන්න; දින 14ට වැඩි සෑම ඉල්ලීමකටම හේතුව සමඟ.
+Send the signed requisitions and the MiHCM joining-date report as proof. || සහතික කිරීමට අත්සන් කළ ඉල්ලීම් සහ MiHCM සේවයට බැඳුණු දින වාර්තාව එවන්න.
+Give the KPI sheet a document number and revision date. || KPI පත්‍රයට ලේඛන අංකයක් සහ සංශෝධන දිනයක් දෙන්න.
+Update step 05 (Continuous monitoring) of the HR Management Programme. || HR කළමනාකරණ වැඩසටහනේ 05 පියවර (අඛණ්ඩ නිරීක්ෂණය) යාවත්කාලීන කරන්න.
+Make the SPARK entry exam a required step in the recruitment flow and the requisition form. || බඳවා ගැනීමේ ක්‍රියාවලියේ සහ ඉල්ලීම් පත්‍රයේ SPARK ප්‍රවේශ විභාගය අනිවාර්ය පියවරක් කරන්න.
+Each month, check the SPARK results against the joining list. || සෑම මසකම SPARK ප්‍රතිඵල සේවයට බැඳුණු අයගේ ලැයිස්තුව සමඟ පරීක්ෂා කරන්න.
+List the remaining SPARK work he has pending and agree it at the meeting. || ඔහුට ඉතිරිව ඇති SPARK වැඩ ලැයිස්තුගත කර රැස්වීමේදී එකඟ වන්න.
+Confirm the criteria and pass marks for each line and model, and add any model still missing. || සෑම පේළියක් සහ මාදිලියක් සඳහාම නිර්ණායක සහ සමත් ලකුණු තහවුරු කර, තවමත් නැති මාදිලි එක් කරන්න.
+Brief the supervisors and assessors on the entry exam, the skill assessment and the matrix. || ප්‍රවේශ විභාගය, කුසලතා ඇගයීම සහ න්‍යාසය ගැන අධීක්ෂකවරුන්ට සහ ඇගයීම් කරන්නන්ට දැනුම් දෙන්න.
+Assess all existing assembly staff to make the baseline skill matrix. || පවතින සියලු එකලස් කිරීමේ සේවකයින් ඇගයීමට ලක් කර ආරම්භක කුසලතා න්‍යාසය සකසන්න.
+Provide screenshots and photos for the before and after evidence. || පෙර සහ පසු සාක්ෂි සඳහා තිර රූ සහ ඡායාරූප සපයන්න.
+8 Dec 2026 || 2026 දෙසැ. 8
+10 Dec 2026 || 2026 දෙසැ. 10
+31 Dec 2026 || 2026 දෙසැ. 31
+31 Jan 2027 || 2027 ජන. 31
+31 Mar 2027 || 2027 මාර්. 31
+Monthly from Jan 2027 || 2027 ජනවාරි සිට මාසිකව
+At the meeting || රැස්වීමේදී
+To be agreed || එකඟ විය යුතුය
 Direct pass rate +2% || සෘජු සමත් අනුපාතය +2%
 90% → 92% · Annually || 90% → 92% · වාර්ෂිකව
 MIS Quality module || MIS තත්ත්ව මොඩියුලය
