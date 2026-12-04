@@ -477,6 +477,12 @@ Steps, targets and monitoring · 04-12-2026 || පියවර, ඉලක්ක 
 SPARK entry exam — supports the new objective || SPARK ප්‍රවේශ විභාගය — නව අරමුණට සහාය වේ
 Live portal · 20 picture questions, English / Sinhala || සජීවී ද්වාරය · පින්තූර ප්‍රශ්න 20ක්, ඉංග්‍රීසි / සිංහල
 Live || සජීවී
+Closed 04-Dec-2026 — achieved. Direct pass 95.0% from 23-Sep to 30-Nov-2026 (52 report days, SKD + CKD) against the 92% target and the 90% starting level. The old objective and its supporting data are in Source Documents below. || 2026-12-04 වසා දමන ලදී — සාක්ෂාත් විය. 2026 සැප්තැම්බර් 23 සිට නොවැම්බර් 30 දක්වා (වාර්තා දින 52, SKD + CKD) සෘජු සමත් 95.0%, ඉලක්කය 92% සහ ආරම්භක මට්ටම 90% ට එදිරිව. පැරණි අරමුණ සහ එහි පදනම් දත්ත පහත ප්‍රභව ලේඛන තුළ ඇත.
+Maintain direct pass at 95% or above (2W SKD and CKD), with section-wise defects communicated every day. Monitored daily on the MIS, reviewed every month and once a year at the Management Review Meeting. || සෘජු සමත් අනුපාතය 95% හෝ ඊට වැඩියෙන් පවත්වා ගන්න (2W SKD සහ CKD), අංශ අනුව දෝෂ සෑම දිනකම දැනුම් දෙමින්. MIS හි දිනපතා නිරීක්ෂණය කර, සෑම මාසයකම සහ වසරකට වරක් කළමනාකරණ සමාලෝචන රැස්වීමේදී සමාලෝචනය කරයි.
+Quality objective — OLD (direct pass 90% to 92%) || තත්ත්ව අරමුණ — පැරණි (සෘජු සමත් 90% සිට 92% දක්වා)
+Data supporting the old objective — Direct pass monitoring sheet || පැරණි අරමුණට පදනම් දත්ත — සෘජු සමත් අධීක්ෂණ පත්‍රිකාව
+Jun 2025 and Sep–Nov 2026 · Excel || 2025 ජූනි සහ 2026 සැප්තැම්බර්–නොවැම්බර් · Excel
+Quality objective — NEW (95% direct pass, daily defects) || තත්ත්ව අරමුණ — නව (සෘජු සමත් 95%, දෛනික දෝෂ)
 Review period || සමාලෝචන කාලය
 Once a year, at the Management Review Meeting. || වසරකට වරක්, කළමනාකරණ සමාලෝචන රැස්වීමේදී.
 Why SPARK || SPARK ඇයි
