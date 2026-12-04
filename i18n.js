@@ -462,24 +462,21 @@ HR objective — SPARK: current condition and pending work || HR අරමුණ
 For the meeting || රැස්වීම සඳහා
 New objective (draft) || නව අරමුණ (කෙටුම්පත)
 Recruitment within 14 days (kept). 100% of new assembly hires pass the SPARK entry exam (70% or more) before line assignment. 100% of assembly staff skill-assessed in SPARK at least once a year. || දින 14ක් ඇතුළත බඳවා ගැනීම (පවත්වා ගනී). නව එකලස් කිරීමේ සේවකයින්ගෙන් 100% ක් පේළියට පත් කිරීමට පෙර SPARK ප්‍රවේශ විභාගය (70% හෝ ඊට වැඩි) සමත් වීම. එකලස් කිරීමේ සේවකයින් 100% ක් අවම වශයෙන් වසරකට වරක් SPARK හි කුසලතා ඇගයීමට ලක් කිරීම.
-Closed 04-Dec-2026 — partly achieved. Apr–Aug 2024: 14.6 days average, 4 of 7 within 14 days. Oct 2025–Oct 2026: 58.9 days average, 3 of 11 within 14 days. Carried into the new objective (Rev 01). The closure record and the KPI sheet are in Source Documents below. || 2026-12-04 දින වසා දමන ලදී — අර්ධ වශයෙන් සාක්ෂාත් කර ගන්නා ලදී. 2024 අප්‍රේල්–අගෝස්තු: සාමාන්‍යය දින 14.6, දින 14ක් ඇතුළත 4/7. 2025 ඔක්තෝබර්–2026 ඔක්තෝබර්: සාමාන්‍යය දින 58.9, දින 14ක් ඇතුළත 3/11. නව අරමුණට (සංශෝධනය 01) ඉදිරියට ගෙන යන ලදී. වසා දැමීමේ වාර්තාව සහ KPI පත්‍රිකාව පහත මූලාශ්‍ර ලේඛනවල ඇත.
-2026–27 objective (Rev 01) || 2026–27 අරමුණ (සංශෝධනය 01)
-New objective (Rev 01) || නව අරමුණ (සංශෝධනය 01)
+Closed 04-Dec-2026 — partly achieved. Apr–Aug 2024: 14.6 days average, 4 of 7 within 14 days. Oct 2025–Oct 2026: 58.9 days average, 3 of 11 within 14 days. Carried into the new objective. The old objective and its supporting data are in Source Documents below. || 2026-12-04 දින වසා දමන ලදී — අර්ධ වශයෙන් සාක්ෂාත් කර ගන්නා ලදී. 2024 අප්‍රේල්–අගෝස්තු: සාමාන්‍යය දින 14.6, දින 14ක් ඇතුළත 4/7. 2025 ඔක්තෝබර්–2026 ඔක්තෝබර්: සාමාන්‍යය දින 58.9, දින 14ක් ඇතුළත 3/11. නව අරමුණට ඉදිරියට ගෙන යන ලදී. පැරණි අරමුණ සහ එහි පදනම් දත්ත පහත මූලාශ්‍ර ලේඛනවල ඇත.
+New objective 2026–27 || නව අරමුණ 2026–27
+New objective || නව අරමුණ
 The old objective measured only how fast a vacancy is filled. It was partly achieved and could not show that the person can do the job. SPARK gives a scored skill record before line assignment, so it is the corrective action for the old objective. It also answers the Stage 2 (Nov 2024) minor NC on clause 7.2 Competence. || පැරණි අරමුණ මැන්නේ පුරප්පාඩුවක් පුරවන වේගය පමණි. එය අර්ධ වශයෙන් සාක්ෂාත් විය; පුද්ගලයාට රැකියාව කළ හැකිදැයි පෙන්වීමට නොහැකි විය. SPARK මගින් රේඛාවට පත් කිරීමට පෙර ලකුණු කළ කුසලතා වාර්තාවක් ලැබෙන බැවින් එය පැරණි අරමුණට නිවැරදි කිරීමේ ක්‍රියාමාර්ගයයි. එය 7.2 නියමයේ (ධාරිතාව) 2024 නොවැම්බර් අදියර 2 සුළු NC ද සම්බන්ධ කරයි.
-Old objective (recruitment within 14 days): closed 04-Dec-2026, partly achieved. 2024: 14.6 days average. Oct 2025–Oct 2026: 58.9 days average, 3 of 11 within 14 days. The new objective (Rev 01) carries it forward. || පැරණි අරමුණ (දින 14ක් ඇතුළත බඳවා ගැනීම): 2026-12-04 වසා දමන ලදී, අර්ධ වශයෙන් සාක්ෂාත් විය. 2024: සාමාන්‍යය දින 14.6. 2025 ඔක්තෝබර්–2026 ඔක්තෝබර්: සාමාන්‍යය දින 58.9, දින 14ක් ඇතුළත 3/11. නව අරමුණ (සංශෝධනය 01) එය ඉදිරියට ගෙන යයි.
-HR Management Programme Rev 00 — objective closed (TVS/QMS/MP/02) || HR කළමනාකරණ වැඩසටහන සංශෝධනය 00 — අරමුණ වසා දමන ලදී (TVS/QMS/MP/02)
-Recruitment within 14 days · closed 04-12-2026 || දින 14ක් ඇතුළත බඳවා ගැනීම · 2026-12-04 වසා දමන ලදී
-Recruitment monitoring KPI sheet — Apr 2024 to Oct 2026 || බඳවා ගැනීම් අධීක්ෂණ KPI පත්‍රිකාව — 2024 අප්‍රේල් සිට 2026 ඔක්තෝබර් දක්වා
-Data behind the HR objective · Excel || HR අරමුණට පදනම් දත්ත · Excel
-HR Management Programme Rev 01 — new objective (TVS/QMS/MP/02) || HR කළමනාකරණ වැඩසටහන සංශෝධනය 01 — නව අරමුණ (TVS/QMS/MP/02)
-Recruitment within 14 days + SPARK skill check · issued 04-12-2026 || දින 14ක් ඇතුළත බඳවා ගැනීම + SPARK කුසලතා පරීක්ෂාව · 2026-12-04 නිකුත් කළ
-HR Management Programme Rev 00 — Word file || HR කළමනාකරණ වැඩසටහන සංශෝධනය 00 — Word ගොනුව
-HR Management Programme Rev 01 — Word file || HR කළමනාකරණ වැඩසටහන සංශෝධනය 01 — Word ගොනුව
-Editable copy || සංස්කරණය කළ හැකි පිටපත
+Old objective (recruitment within 14 days): closed 04-Dec-2026, partly achieved. 2024: 14.6 days average. Oct 2025–Oct 2026: 58.9 days average, 3 of 11 within 14 days. The new objective carries it forward. || පැරණි අරමුණ (දින 14ක් ඇතුළත බඳවා ගැනීම): 2026-12-04 වසා දමන ලදී, අර්ධ වශයෙන් සාක්ෂාත් විය. 2024: සාමාන්‍යය දින 14.6. 2025 ඔක්තෝබර්–2026 ඔක්තෝබර්: සාමාන්‍යය දින 58.9, දින 14ක් ඇතුළත 3/11. නව අරමුණ එය ඉදිරියට ගෙන යයි.
 View || බලන්න
-Download || බාගන්න
-HR objective Rev 00 closed — TVS/QMS/MP/02 (old objective, results, conclusion) || HR අරමුණ සංශෝධනය 00 වසා දමන ලදී — TVS/QMS/MP/02 (පැරණි අරමුණ, ප්‍රතිඵල, නිගමනය)
-HR objective Rev 01 — TVS/QMS/MP/02 (new objective with SPARK) || HR අරමුණ සංශෝධනය 01 — TVS/QMS/MP/02 (SPARK සහිත නව අරමුණ)
+HR objective — OLD (recruitment within 14 days) || HR අරමුණ — පැරණි (දින 14ක් ඇතුළත බඳවා ගැනීම)
+Results and conclusion · closed 04-12-2026 || ප්‍රතිඵල සහ නිගමනය · 2026-12-04 වසා දමන ලදී
+Data supporting the old objective — Recruitment monitoring KPI sheet || පැරණි අරමුණට පදනම් දත්ත — බඳවා ගැනීම් අධීක්ෂණ KPI පත්‍රිකාව
+Apr 2024 to Oct 2026 · Excel || 2024 අප්‍රේල් සිට 2026 ඔක්තෝබර් දක්වා · Excel
+HR objective — NEW (with SPARK skill check) || HR අරමුණ — නව (SPARK කුසලතා පරීක්ෂාව සහිත)
+Steps, targets and monitoring · 04-12-2026 || පියවර, ඉලක්ක සහ අධීක්ෂණය · 2026-12-04
+SPARK entry exam — supports the new objective || SPARK ප්‍රවේශ විභාගය — නව අරමුණට සහාය වේ
+Live portal · 20 picture questions, English / Sinhala || සජීවී ද්වාරය · පින්තූර ප්‍රශ්න 20ක්, ඉංග්‍රීසි / සිංහල
+Live || සජීවී
 Review period || සමාලෝචන කාලය
 Once a year, at the Management Review Meeting. || වසරකට වරක්, කළමනාකරණ සමාලෝචන රැස්වීමේදී.
 Why SPARK || SPARK ඇයි
