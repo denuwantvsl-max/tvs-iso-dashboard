@@ -565,6 +565,25 @@ Data supporting the old objective — units per person by month || පැරණ�
 2023, 2025 and 2026 records, by section, plan baseline, data checks · Excel || 2023, 2025 සහ 2026 වාර්තා, අංශය අනුව, සැලසුම් මූලික දත්ත, දත්ත පරීක්ෂා · Excel
 Production objective — NEW (95% of plan built, units per person on MIS) || නිෂ්පාදන අරමුණ — නව (සැලැස්මෙන් 95% ක් නිපදවීම, MIS මත පුද්ගලයෙකුට ඒකක)
 Last year's records — 2025 || පසුගිය වසරේ වාර්තා — 2025
+Closed 06-Dec-2026 — not achieved. Dealer survey: 85.4% in 2024 (41 dealers) and 88.5% in 2025 (205 dealers) against 90%; no survey yet in 2026. Lowest in 2025: timely delivery 85.1% and response to reported issues 85.2%. The old objective and its supporting data are in Source Documents below. || 2026-12-06 වසා දමන ලදී — ළඟා නොවීය. වෙළෙන්දන්ගේ සමීක්ෂණය: 2024 දී 85.4% (වෙළෙන්දන් 41) සහ 2025 දී 88.5% (වෙළෙන්දන් 205), ඉලක්කය 90%; 2026 දී තවම සමීක්ෂණයක් නැත. 2025 දී අඩුම: නියමිත වේලාවට බෙදාහැරීම 85.1% සහ වාර්තා කළ ගැටලුවලට ප්‍රතිචාරය 85.2%. පැරණි අරමුණ සහ එහි පදනම් දත්ත පහත මූලාශ්‍ර ලේඛනවල ඇත.
+90% or above in the yearly dealer survey with no parameter below 85%, survey fully on the online form, AI summary of dealer comments, and action on the two lowest parameters through the MIS Delivery dashboard and a dealer issue log. Reviewed once a year at the Management Review Meeting. || වාර්ෂික වෙළෙන්දන් සමීක්ෂණයේ 90% හෝ ඊට වැඩි, කිසිදු පරාමිතියක් 85% ට අඩු නොවීම, සමීක්ෂණය සම්පූර්ණයෙන් මාර්ගගත පෝරමයෙන්, වෙළෙන්දන්ගේ අදහස් AI මගින් සාරාංශ කිරීම, සහ අඩුම පරාමිති දෙක සඳහා MIS බෙදාහැරීම් උපකරණ පුවරුව සහ වෙළෙන්දන් ගැටලු ලොගය හරහා ක්‍රියාමාර්ග. කළමනාකරණ සමාලෝචන රැස්වීමේදී වසරකට වරක් සමාලෝචනය කෙරේ.
+Closed 06-Dec-2026 — achieved. Requests per month stayed at or below 10 in 31 of 32 months: 2024 2–9 after the first month (18 in Mar 2024), 2025 3–8, 2026 0–3 to Oct. From 26-Oct-2026 the CMMS also raises a work order for every "Not OK" daily check. The old objective and its supporting data are in Source Documents below. || 2026-12-06 වසා දමන ලදී — ළඟා විය. මාසයක ඉල්ලීම් මාස 32 න් 31 කදී 10 හෝ ඊට අඩු විය: 2024 පළමු මාසයෙන් පසු 2–9 (2024 මාර්තු 18), 2025 3–8, 2026 ඔක්තෝබර් දක්වා 0–3. 2026-10-26 සිට CMMS මගින් "හරි නැති" සෑම දෛනික පරීක්ෂාවකටම කාර්ය ඇණවුමක් ද සාදයි. පැරණි අරමුණ සහ එහි පදනම් දත්ත පහත මූලාශ්‍ර ලේඛනවල ඇත.
+At least 95% of planned preventive maintenance checks done on time every month in the CMMS, every corrective work order closed within its target time (4 hours, 1 day, 7 days), and daily generator, compressor and water readings by 10:00 on 95% of working days. Baseline 6-Dec-2026: 21 of 78 PM tasks overdue, readings by 10:00 on 10 of 20 days. Reviewed once a year at the Management Review Meeting. || CMMS හි සැලසුම් කළ නිවාරණ නඩත්තු පරීක්ෂාවලින් අවම වශයෙන් 95% ක් සෑම මසකම නියමිත වේලාවට, සෑම නිවැරදි කිරීමේ කාර්ය ඇණවුමක්ම ඉලක්ක කාලය තුළ (පැය 4, දින 1, දින 7) වසා දැමීම, සහ වැඩ කරන දිනවලින් 95% කදී ජනක යන්ත්‍ර, සම්පීඩක සහ ජල කියවීම් 10:00 ට පෙර. මූලික දත්ත 2026-12-06: PM කාර්ය 78 න් 21 ක් කල් ඉකුත්, කියවීම් 10:00 ට පෙර දින 20 න් 10. කළමනාකරණ සමාලෝචන රැස්වීමේදී වසරකට වරක් සමාලෝචනය කෙරේ.
+Online survey form || මාර්ගගත සමීක්ෂණ පෝරමය
+— dealer survey with the 8 parameters, built Oct 2025 || — පරාමිති 8 සහිත වෙළෙන්දන් සමීක්ෂණය, 2025 ඔක්තෝබර් ගොඩනඟන ලදී
+Department objectives 2024–2026 — summary for the auditor || දෙපාර්තමේන්තු අරමුණු 2024–2026 — විගණකට සාරාංශය
+All 7 departments by year, status, new objective, what is still missing || දෙපාර්තමේන්තු 7 ම වසර අනුව, තත්ත්වය, නව අරමුණ, තවම අඩු දේ
+Department objectives 2024–2026 — summary and missing data tracker || දෙපාර්තමේන්තු අරමුණු 2024–2026 — සාරාංශය සහ අඩු දත්ත පසුවිපරම
+Customer satisfaction objective — OLD (85% to 90%) || පාරිභෝගික තෘප්ති අරමුණ — පැරණි (85% සිට 90% දක්වා)
+Data supporting the old objective — dealer survey 2024 and 2025 || පැරණි අරමුණට පදනම් දත්ත — වෙළෙන්දන් සමීක්ෂණය 2024 සහ 2025
+By parameter, data checks · Excel || පරාමිතිය අනුව, දත්ත පරීක්ෂා · Excel
+Customer satisfaction objective — NEW (90% with online survey) || පාරිභෝගික තෘප්ති අරමුණ — නව (මාර්ගගත සමීක්ෂණය සමඟ 90%)
+Maintenance objective — OLD (online system, no more than 10 requests a month) || නඩත්තු අරමුණ — පැරණි (මාර්ගගත පද්ධතිය, මසකට ඉල්ලීම් 10 කට නොවැඩි)
+Data supporting the old objective — maintenance requests per month 2024–2026 || පැරණි අරමුණට පදනම් දත්ත — මසකට නඩත්තු ඉල්ලීම් 2024–2026
+CMMS baseline, data checks · Excel || CMMS මූලික දත්ත, දත්ත පරීක්ෂා · Excel
+Maintenance objective — NEW (95% of PM on time in the CMMS) || නඩත්තු අරමුණ — නව (CMMS හි PM වලින් 95% නියමිත වේලාවට)
+Missing data requested from each department || එක් එක් දෙපාර්තමේන්තුවෙන් ඉල්ලූ අඩු දත්ත
+Fill-in sheets, reply by 12-Dec-2026 || පිරවිය යුතු පත්‍රිකා, 2026-12-12 ට පෙර පිළිතුරු දෙන්න
 Quality 2025 — Direct pass by month, Aug 2024 – Sep 2025 || තත්ත්වය 2025 — මාසය අනුව සෘජු සමත්, 2024 අගෝස්තු – 2025 සැප්තැම්බර්
 Aug 2024 – Sep 2025 and Sep–Nov 2026 · Excel || 2024 අගෝස්තු – 2025 සැප්තැම්බර් සහ 2026 සැප්තැම්බර්–නොවැම්බර් · Excel
 Direct pass by month, Aug 2024 – Sep 2025 || මාසය අනුව සෘජු සමත්, 2024 අගෝස්තු – 2025 සැප්තැම්බර්
