@@ -477,13 +477,13 @@ Steps, targets and monitoring · 04-12-2026 || පියවර, ඉලක්ක 
 SPARK entry exam — supports the new objective || SPARK ප්‍රවේශ විභාගය — නව අරමුණට සහාය වේ
 Live portal · 20 picture questions, English / Sinhala || සජීවී ද්වාරය · පින්තූර ප්‍රශ්න 20ක්, ඉංග්‍රීසි / සිංහල
 Live || සජීවී
-Closed 04-Dec-2026 — achieved. Direct pass 95.0% from 23-Sep to 30-Nov-2026 (52 report days, SKD + CKD) against the 92% target and the 90% starting level. The old objective and its supporting data are in Source Documents below. || 2026-12-04 වසා දමන ලදී — සාක්ෂාත් විය. 2026 සැප්තැම්බර් 23 සිට නොවැම්බර් 30 දක්වා (වාර්තා දින 52, SKD + CKD) සෘජු සමත් 95.0%, ඉලක්කය 92% සහ ආරම්භක මට්ටම 90% ට එදිරිව. පැරණි අරමුණ සහ එහි පදනම් දත්ත පහත ප්‍රභව ලේඛන තුළ ඇත.
+Closed 04-Dec-2026 — achieved. Direct pass 95.0% from 23-Sep to 30-Nov-2026 (52 report days, SKD + CKD) against the 92% target and the 90% starting level. In 2025: CKD at or above 92% every month Jan–Sep; SKD 67–73% at T1 in Jul–Sep 2025, below target. The old objective and its supporting data are in Source Documents below. || 2026-12-04 වසා දමන ලදී — සාක්ෂාත් විය. 2026 සැප්තැම්බර් 23 සිට නොවැම්බර් 30 දක්වා (වාර්තා දින 52, SKD + CKD) සෘජු සමත් 95.0%, ඉලක්කය 92% සහ ආරම්භක මට්ටම 90% ට එදිරිව. පැරණි අරමුණ සහ එහි පදනම් දත්ත පහත ප්‍රභව ලේඛන තුළ ඇත. 2025 දී: CKD ජනවාරි–සැප්තැම්බර් සෑම මසකම 92% හෝ ඊට වැඩි; SKD 2025 ජූලි–සැප්තැම්බර් T1 හි 67–73%, ඉලක්කයට අඩුයි.
 Maintain direct pass at 95% or above (2W SKD and CKD), with section-wise defects communicated every day. Monitored daily on the MIS, reviewed once a year at the Management Review Meeting. || සෘජු සමත් අනුපාතය 95% හෝ ඊට වැඩියෙන් පවත්වා ගන්න (2W SKD සහ CKD), අංශ අනුව දෝෂ සෑම දිනකම දැනුම් දෙමින්. MIS හි දිනපතා නිරීක්ෂණය කර, වසරකට වරක් කළමනාකරණ සමාලෝචන රැස්වීමේදී සමාලෝචනය කරයි.
 Quality objective — OLD (direct pass 90% to 92%) || තත්ත්ව අරමුණ — පැරණි (සෘජු සමත් 90% සිට 92% දක්වා)
 Data supporting the old objective — Direct pass monitoring sheet || පැරණි අරමුණට පදනම් දත්ත — සෘජු සමත් අධීක්ෂණ පත්‍රිකාව
 Jun 2025 and Sep–Nov 2026 · Excel || 2025 ජූනි සහ 2026 සැප්තැම්බර්–නොවැම්බර් · Excel
 Quality objective — NEW (95% direct pass, daily defects) || තත්ත්ව අරමුණ — නව (සෘජු සමත් 95%, දෛනික දෝෂ)
-Closed 06-Dec-2026 — all actions completed. ERP update done; two container unloading platforms installed (Sep 2026). The old objective, its supporting data and the proof documents are in Source Documents below. || 2026-12-06 වසා දමන ලදී — සියලු ක්‍රියාමාර්ග සම්පූර්ණයි. ERP යාවත්කාලීනය කර ඇත; බහාලුම් ගොඩබෑමේ වේදිකා දෙකක් ස්ථාපනය කර ඇත (2026 සැප්තැම්බර්). පැරණි අරමුණ, එහි පදනම් දත්ත සහ සාක්ෂි ලේඛන පහත ප්‍රභව ලේඛන තුළ ඇත.
+Closed 06-Dec-2026 — all actions completed. ERP update done; two container unloading platforms installed (Sep 2026). 2025: IFS GRN in use (Jun 2025) and unloading checklists CL-51 and CL-52 issued (Sep 2025); no GRN times were recorded. The old objective, its supporting data and the proof documents are in Source Documents below. || 2026-12-06 වසා දමන ලදී — සියලු ක්‍රියාමාර්ග සම්පූර්ණයි. ERP යාවත්කාලීනය කර ඇත; බහාලුම් ගොඩබෑමේ වේදිකා දෙකක් ස්ථාපනය කර ඇත (2026 සැප්තැම්බර්). පැරණි අරමුණ, එහි පදනම් දත්ත සහ සාක්ෂි ලේඛන පහත ප්‍රභව ලේඛන තුළ ඇත. 2025: IFS GRN භාවිතයේ (2025 ජූනි) සහ බෑමේ පිරික්සුම් ලැයිස්තු CL-51 සහ CL-52 නිකුත් කෙරිණි (2025 සැප්තැම්බර්); GRN කාල වාර්තා කර නැත.
 Verify 100% of the bikes received in every shipment at de-packing with TVS Chassis Verify (chassis photograph matched to the packing list, engine number checked), 0 unverified bikes released. Photographs and reports are kept for the Department of Motor Traffic. Checked on every shipment, reviewed every 8 months. || සෑම නැව්ගත කිරීමකම ලැබෙන බයික් 100%ක් ඇසුරුම් ඉවත් කිරීමේදී TVS Chassis Verify මගින් තහවුරු කරන්න (චැසි ඡායාරූපය ඇසුරුම් ලැයිස්තුවට ගැළපීම, එන්ජින් අංකය පරීක්ෂාව); තහවුරු නොකළ බයික් 0ක් නිකුත් කරයි. ඡායාරූප සහ වාර්තා මෝටර් රථ ප්‍රවාහන දෙපාර්තමේන්තුව සඳහා තබා ගනී. සෑම නැව්ගත කිරීමකදීම පරීක්ෂා කර, මාස 8කට වරක් සමාලෝචනය කරයි.
 Stores objective — OLD (unloading verification and GRN time) || ගබඩා අරමුණ — පැරණි (බහාලුම් ගොඩබෑම සහ GRN කාලය)
 Data supporting the old objective — Unloading platform and records || පැරණි අරමුණට පදනම් දත්ත — ගොඩබෑමේ වේදිකාව සහ වාර්තා
@@ -565,6 +565,12 @@ Data supporting the old objective — units per person by month || පැරණ�
 2023, 2025 and 2026 records, by section, plan baseline, data checks · Excel || 2023, 2025 සහ 2026 වාර්තා, අංශය අනුව, සැලසුම් මූලික දත්ත, දත්ත පරීක්ෂා · Excel
 Production objective — NEW (95% of plan built, units per person on MIS) || නිෂ්පාදන අරමුණ — නව (සැලැස්මෙන් 95% ක් නිපදවීම, MIS මත පුද්ගලයෙකුට ඒකක)
 Last year's records — 2025 || පසුගිය වසරේ වාර්තා — 2025
+Quality 2025 — Direct pass by month, Aug 2024 – Sep 2025 || තත්ත්වය 2025 — මාසය අනුව සෘජු සමත්, 2024 අගෝස්තු – 2025 සැප්තැම්බර්
+Aug 2024 – Sep 2025 and Sep–Nov 2026 · Excel || 2024 අගෝස්තු – 2025 සැප්තැම්බර් සහ 2026 සැප්තැම්බර්–නොවැම්බර් · Excel
+Direct pass by month, Aug 2024 – Sep 2025 || මාසය අනුව සෘජු සමත්, 2024 අගෝස්තු – 2025 සැප්තැම්බර්
+Unloading checklist SKD 2W, TVS-QMS-CL-51 (Sep 2025) || බෑමේ පිරික්සුම් ලැයිස්තුව SKD 2W, TVS-QMS-CL-51 (2025 සැප්තැම්බර්)
+Unloading checklist SKD 3W, TVS-QMS-CL-52 (Sep 2025) || බෑමේ පිරික්සුම් ලැයිස්තුව SKD 3W, TVS-QMS-CL-52 (2025 සැප්තැම්බර්)
+No requisitions recorded Sep 2024 – Sep 2025 || 2024 සැප්තැම්බර් – 2025 සැප්තැම්බර් ඉල්ලීම් වාර්තා කර නැත
 For the auditor's cross-check || විගණකගේ හරස් පරීක්ෂාව සඳහා
 The 2025 versions kept for Surveillance Audit 1 (13-Oct-2025), as they were. The closed objectives above continue from them. || අධීක්ෂණ විගණනය 1 (2025-10-13) සඳහා තබා ගත් 2025 පිටපත්, එලෙසම. ඉහත වසා දැමූ අරමුණු ඒවායින් ඉදිරියට යයි.
 2025 management programme || 2025 කළමනාකරණ වැඩසටහන
