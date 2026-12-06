@@ -557,13 +557,44 @@ units per person tracked daily per section (CKD / SKD / 3W) from the MIS Pulse; 
 MIS Production module || MIS නිෂ්පාදන මොඩියුලය
 — plan against built by line, productivity per line, SKD and CKD floor screens, built 15–21 Sep 2026 || — පේළිය අනුව සැලැස්මට එරෙහිව නිපදවූ ප්‍රමාණය, පේළිය අනුව ඵලදායිතාව, SKD සහ CKD බිම් තිර, 2026 සැප්තැම්බර් 15–21 ගොඩනඟන ලදී
 — answers production questions with the AI assistant, and an AI weekly reading every Sunday || — AI සහායකය සමඟ නිෂ්පාදන ප්‍රශ්නවලට පිළිතුරු දෙයි, සහ සෑම ඉරිදාවකම AI සතිපතා කියවීමක්
-Closed 06-Dec-2026 — target reached on the records available. Units per person per day, whole plant: 3.26 to 5.43 a month from Jul 2025, 4.15 on average in Jan–Nov 2026 (2W SKD 6.87, 2W CKD 2.63, 3W 0.86). Limits: how the 2.0 starting value was measured is not on record, no record was found for Apr 2024 – Jun 2025, and the sheets count people differently. The old objective and its supporting data are in Source Documents below. || 2026-12-06 වසා දමන ලදී — පවතින වාර්තා අනුව ඉලක්කය ළඟා විය. මුළු කම්හලේම දිනකට පුද්ගලයෙකුට ඒකක: 2025 ජූලි සිට මසකට 3.26 සිට 5.43 දක්වා, 2026 ජනවාරි–නොවැම්බර් සාමාන්‍යය 4.15 (2W SKD 6.87, 2W CKD 2.63, 3W 0.86). සීමා: ආරම්භක අගය 2.0 මනින ලද ආකාරය වාර්තාවල නැත, 2024 අප්‍රේල් – 2025 ජූනි සඳහා වාර්තාවක් හමු නොවීය, සහ පත්‍රිකා පුද්ගලයින් ගණන් කරන්නේ වෙනස් ආකාරයෙනි. පැරණි අරමුණ සහ එහි පදනම් දත්ත පහත මූලාශ්‍ර ලේඛනවල ඇත.
+Closed 06-Dec-2026 — partly achieved. Units per person per day: Jan–May 2025 0.98 to 1.83, below the 2.2 target; Jun 2025 2.36; every month with a headcount from Jul 2025 above 2.2 (Jan–Nov 2026 average 4.15). From Jul 2025 people are counted by section, so the figures before and after are not fully comparable; no record was found for Apr–Dec 2024. The old objective and its supporting data are in Source Documents below. || 2026-12-06 වසා දමන ලදී — අර්ධ වශයෙන් ළඟා විය. දිනකට පුද්ගලයෙකුට ඒකක: 2025 ජනවාරි–මැයි 0.98 සිට 1.83 දක්වා, ඉලක්කය 2.2 ට අඩුයි; 2025 ජූනි 2.36; 2025 ජූලි සිට ශ්‍රම සංඛ්‍යාව සහිත සෑම මසකම 2.2 ට ඉහළින් (2026 ජනවාරි–නොවැම්බර් සාමාන්‍යය 4.15). 2025 ජූලි සිට පුද්ගලයින් අංශය අනුව ගණන් කෙරේ, එබැවින් පෙර සහ පසු සංඛ්‍යා සම්පූර්ණයෙන් සැසඳිය නොහැක; 2024 අප්‍රේල්–දෙසැම්බර් සඳහා වාර්තාවක් හමු නොවීය. පැරණි අරමුණ සහ එහි පදනම් දත්ත පහත මූලාශ්‍ර ලේඛනවල ඇත.
 Build at least 95% of the daily plan on at least 90% of production days every month on each line (Line 01, Line 02, Three-wheel line and 2W CKD), with the plan set before the shift, and keep units per person per day in each section at or above the 2026 level. Baseline Sep–Nov 2026: Line 01 97%, Line 02 98%, Three-wheel line 77% of days. Monitored every day on the MIS, causes checked every week with the AI weekly reading, reviewed once a year at the Management Review Meeting. || සෑම පේළියකම (Line 01, Line 02, ත්‍රිරෝද පේළිය සහ 2W CKD) සෑම මසකම නිෂ්පාදන දිනවලින් අවම වශයෙන් 90% ක දී දෛනික සැලැස්මෙන් අවම වශයෙන් 95% ක් නිපදවීම, සැලැස්ම මාරුවට පෙර සකසා, සහ සෑම අංශයකම දිනකට පුද්ගලයෙකුට ඒකක 2026 මට්ටමේ හෝ ඊට ඉහළින් පවත්වා ගැනීම. මූලික දත්ත 2026 සැප්තැම්බර්–නොවැම්බර්: Line 01 දිනවලින් 97%, Line 02 98%, ත්‍රිරෝද පේළිය 77%. MIS මත දිනපතා අධීක්ෂණය, AI සතිපතා කියවීම සමඟ සෑම සතියකම හේතු පරීක්ෂා කර, කළමනාකරණ සමාලෝචන රැස්වීමේදී වසරකට වරක් සමාලෝචනය කෙරේ.
 Production objective — OLD (productivity factor 2.0 to 2.2) || නිෂ්පාදන අරමුණ — පැරණි (ඵලදායිතා සාධකය 2.0 සිට 2.2 දක්වා)
 Word document || Word ලේඛනය
 Data supporting the old objective — units per person by month || පැරණි අරමුණට පදනම් දත්ත — මාසය අනුව පුද්ගලයෙකුට ඒකක
 2023, 2025 and 2026 records, by section, plan baseline, data checks · Excel || 2023, 2025 සහ 2026 වාර්තා, අංශය අනුව, සැලසුම් මූලික දත්ත, දත්ත පරීක්ෂා · Excel
 Production objective — NEW (95% of plan built, units per person on MIS) || නිෂ්පාදන අරමුණ — නව (සැලැස්මෙන් 95% ක් නිපදවීම, MIS මත පුද්ගලයෙකුට ඒකක)
+Last year's records — 2025 || පසුගිය වසරේ වාර්තා — 2025
+For the auditor's cross-check || විගණකගේ හරස් පරීක්ෂාව සඳහා
+The 2025 versions kept for Surveillance Audit 1 (13-Oct-2025), as they were. The closed objectives above continue from them. || අධීක්ෂණ විගණනය 1 (2025-10-13) සඳහා තබා ගත් 2025 පිටපත්, එලෙසම. ඉහත වසා දැමූ අරමුණු ඒවායින් ඉදිරියට යයි.
+2025 management programme || 2025 කළමනාකරණ වැඩසටහන
+2025 monitoring record || 2025 අධීක්ෂණ වාර්තාව
+All departments || සියලු දෙපාර්තමේන්තු
+Human Resource || මානව සම්පත්
+Quality || තත්ත්වය
+Production || නිෂ්පාදනය
+Delivery || බෙදාහැරීම
+Customer Satisfaction || පාරිභෝගික තෘප්තිය
+Objective Monitoring Table TVS/QMS/OMT/01 (2025 copy) || අරමුණු අධීක්ෂණ වගුව TVS/QMS/OMT/01 (2025 පිටපත)
+Management Review Meeting 08-Oct-2025 (agenda and minutes) || කළමනාකරණ සමාලෝචන රැස්වීම 2025-10-08 (න්‍යාය පත්‍රය සහ වාර්තාව)
+HR management programme (updated 05-Oct-2025) || මානව සම්පත් කළමනාකරණ වැඩසටහන (2025-10-05 යාවත්කාලීන)
+Recruitment monitoring KPI sheet (Oct 2025) || බඳවා ගැනීම් අධීක්ෂණ KPI පත්‍රිකාව (2025 ඔක්තෝබර්)
+Quality management programme (updated 05-Oct-2025) || තත්ත්ව කළමනාකරණ වැඩසටහන (2025-10-05 යාවත්කාලීන)
+Direct pass chart, June 2025 || සෘජු සමත් ප්‍රස්ථාරය, 2025 ජූනි
+Production management programme (updated 12-Oct-2025) || නිෂ්පාදන කළමනාකරණ වැඩසටහන (2025-10-12 යාවත්කාලීන)
+Assembly productivity and efficiency, Jan–Jun 2025 || එකලස් කිරීමේ ඵලදායිතාව සහ කාර්යක්ෂමතාව, 2025 ජනවාරි–ජූනි
+Production record, Jul–Oct 2025 || නිෂ්පාදන වාර්තාව, 2025 ජූලි–ඔක්තෝබර්
+Stores management programme (updated 05-Oct-2025) || ගබඩා කළමනාකරණ වැඩසටහන (2025-10-05 යාවත්කාලීන)
+GRN screen records, June 2025 || GRN තිර වාර්තා, 2025 ජූනි
+Delivery management programme (last updated 28-Oct-2024) || බෙදාහැරීම් කළමනාකරණ වැඩසටහන (අවසන් යාවත්කාලීනය 2024-10-28)
+Delivery Monitoring Sheet results, 2025 months included || බෙදාහැරීම් අධීක්ෂණ පත්‍රිකා ප්‍රතිඵල, 2025 මාස ඇතුළුව
+Customer satisfaction management programme (updated 05-Oct-2025) || පාරිභෝගික තෘප්ති කළමනාකරණ වැඩසටහන (2025-10-05 යාවත්කාලීන)
+Customer satisfaction monitoring sheet (27-Oct-2025) || පාරිභෝගික තෘප්ති අධීක්ෂණ පත්‍රිකාව (2025-10-27)
+Maintenance management programme (last updated 12-Aug-2024) || නඩත්තු කළමනාකරණ වැඩසටහන (අවසන් යාවත්කාලීනය 2024-08-12)
+Maintenance work request responses (2024–2026) || නඩත්තු කාර්ය ඉල්ලීම් ප්‍රතිචාර (2024–2026)
+Objective Monitoring Table OMT/01 — 2025 copy || අරමුණු අධීක්ෂණ වගුව OMT/01 — 2025 පිටපත
+Production 2025 — Assembly productivity and efficiency, Jan–Jun 2025 || නිෂ්පාදනය 2025 — එකලස් කිරීමේ ඵලදායිතාව සහ කාර්යක්ෂමතාව, 2025 ජනවාරි–ජූනි
+Production 2025 — Production record, Jul–Oct 2025 || නිෂ්පාදනය 2025 — නිෂ්පාදන වාර්තාව, 2025 ජූලි–ඔක්තෝබර්
 Unloading verification + GRN time of CKD/DVA shipments −10% || CKD/DVA නැව්ගත කිරීම් බෑමේ සත්‍යාපනය + GRN කාලය −10%
 12 h → 10 h · 8 months || පැය 12 → පැය 10 · මාස 8
 — AI reads the chassis and engine number photos at de-packing and checks them against the shipment packing list; mismatches are held || — ඇසුරුම් ඉවත් කිරීමේදී AI මගින් චැසි සහ එන්ජින් අංක ඡායාරූප කියවා නැව්ගත ඇසුරුම් ලැයිස්තුව සමඟ පරීක්ෂා කරයි; නොගැළපෙන ඒවා රඳවා තබයි
