@@ -71,7 +71,7 @@
       { c: '6.2', t: 'Quality objective — OLD (direct pass 90% to 92%)', type: 'pdf', s: 'ok', u: d('1UBknpAEJatREBAG1H5LqnAYXsOGXI4VC') },
       { c: '6.2', t: 'Data supporting the old objective — Direct pass monitoring sheet', type: 'excel', s: 'ok', u: d('1dYWRObt0DnfnCVRxzWdKBrQYrOFADe_T') },
       { c: '6.2', t: 'Quality objective — NEW (95% direct pass, daily defects)', type: 'pdf', s: 'ok', u: d('1ZofXg2__i6myIuej4rPzF3wg-ZmfsHxN') },
-      { c: '6.2', t: 'Stores objective — OLD (unloading verification and GRN time)', type: 'pdf', s: 'ok', u: d('17LK4cMXhgm5sEnvbpIlNzeFr5G_KJRlc') },
+      { c: '6.2', t: 'Stores objective — OLD (unloading verification and GRN time)', type: 'pdf', s: 'ok', u: d('1dYg6wnBPDKbZsklFAxeaN8n7iI4BQlsq') },
       { c: '6.2', t: 'Data supporting the old objective — Unloading platform and records', type: 'excel', s: 'ok', u: d('1qJbeSwnA2qE3rTXC6bfRwANK3qIXpfAj') },
       { c: '6.2', t: 'Proof — Unloading platform quotation, Jayanath Engineering (15-Jun-2026)', type: 'pdf', s: 'ok', u: d('1UkzM2nbzKuF4uIB-gl4u3qmGciGLCqDQ') },
       { c: '6.2', t: 'Proof — Unloading platform invoice, work completed (01-Sep-2026)', type: 'word', s: 'ok', u: d('1jw63jr204vu3pBdbLIs5j9EzPSX4KWuQ') },
