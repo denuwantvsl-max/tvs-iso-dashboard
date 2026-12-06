@@ -79,7 +79,7 @@
       { c: '6.2', t: 'Stores action plan — TVS Chassis Verify', type: 'pdf', s: 'ok', u: d('16uwFZhYRUllD7i9PBd-3cnbC31H3ws0C') },
       { c: '6.2', t: 'Delivery objective — OLD (on-time delivery within 72 hours)', type: 'pdf', s: 'ok', u: d('110EZOfVPRPj4tjKU37LDvCrnYOi6sMJL') },
       { c: '6.2', t: 'Data supporting the old objective — Delivery Monitoring Sheet (on-time %)', type: 'excel', s: 'ok', u: d('1mjhNomHAmG4PZLd55PFI2qaF8gPqvC9Y') },
-      { c: '6.2', t: 'Delivery objective — NEW (delivery plan 95% on dashboard)', type: 'pdf', s: 'ok', u: d('1PpWNMaA355Obn0Kvh_nygSmrOxOjs-ig') },
+      { c: '6.2', t: 'Delivery objective — NEW (delivery plan 95% on dashboard)', type: 'pdf', s: 'ok', u: d('1aq-R9YRW159ADY2XimvtqnT9lu1fYyNn') },
       { c: '6.2', t: 'Department management programmes', type: 'folder', s: 'ok', u: f('14UTt4FuuHmRq6-revc1lkUyzPXXHgLym') },
       { c: '6.2', t: 'Department objectives 2026–27 + 2026 results', type: 'page', s: 'pending', u: 'department-objectives.html', n: 'Draft waiting for MR approval' },
       { c: '6.3', t: 'How changes are planned — Quality Manual 6.3 (QMS-M-06)', type: 'word', s: 'ok', u: d('1yVew1lD_xYQsLsPjlF0mzzbchKlOC0TC'), n: 'Changes are decided and recorded in the MRM' },
