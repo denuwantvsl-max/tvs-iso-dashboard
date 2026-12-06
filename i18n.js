@@ -483,6 +483,23 @@ Quality objective — OLD (direct pass 90% to 92%) || තත්ත්ව අර�
 Data supporting the old objective — Direct pass monitoring sheet || පැරණි අරමුණට පදනම් දත්ත — සෘජු සමත් අධීක්ෂණ පත්‍රිකාව
 Jun 2025 and Sep–Nov 2026 · Excel || 2025 ජූනි සහ 2026 සැප්තැම්බර්–නොවැම්බර් · Excel
 Quality objective — NEW (95% direct pass, daily defects) || තත්ත්ව අරමුණ — නව (සෘජු සමත් 95%, දෛනික දෝෂ)
+Closed 06-Dec-2026 — all actions completed. ERP update done; two container unloading platforms installed (Sep 2026). The old objective, its supporting data and the proof documents are in Source Documents below. || 2026-12-06 වසා දමන ලදී — සියලු ක්‍රියාමාර්ග සම්පූර්ණයි. ERP යාවත්කාලීනය කර ඇත; බහාලුම් ගොඩබෑමේ වේදිකා දෙකක් ස්ථාපනය කර ඇත (2026 සැප්තැම්බර්). පැරණි අරමුණ, එහි පදනම් දත්ත සහ සාක්ෂි ලේඛන පහත ප්‍රභව ලේඛන තුළ ඇත.
+Verify 100% of the bikes received in every shipment at de-packing with TVS Chassis Verify (chassis photograph matched to the packing list, engine number checked), 0 unverified bikes released. Photographs and reports are kept for the Department of Motor Traffic. Checked every week, reviewed every month and once a year at the Management Review Meeting. || සෑම නැව්ගත කිරීමකම ලැබෙන බයික් 100%ක් ඇසුරුම් ඉවත් කිරීමේදී TVS Chassis Verify මගින් තහවුරු කරන්න (චැසි ඡායාරූපය ඇසුරුම් ලැයිස්තුවට ගැළපීම, එන්ජින් අංකය පරීක්ෂාව); තහවුරු නොකළ බයික් 0ක් නිකුත් කරයි. ඡායාරූප සහ වාර්තා මෝටර් රථ ප්‍රවාහන දෙපාර්තමේන්තුව සඳහා තබා ගනී. සෑම සතියකම පරීක්ෂා කර, සෑම මාසයකම සහ වසරකට වරක් කළමනාකරණ සමාලෝචන රැස්වීමේදී සමාලෝචනය කරයි.
+Stores objective — OLD (unloading verification and GRN time) || ගබඩා අරමුණ — පැරණි (බහාලුම් ගොඩබෑම සහ GRN කාලය)
+Data supporting the old objective — Unloading platform and records || පැරණි අරමුණට පදනම් දත්ත — ගොඩබෑමේ වේදිකාව සහ වාර්තා
+Actions, quotation and invoice · Excel || ක්‍රියාමාර්ග, මිල ගණන් සහ ඉන්වොයිසිය · Excel
+Proof — Unloading platform quotation, Jayanath Engineering (15-Jun-2026) || සාක්ෂි — ගොඩබෑමේ වේදිකා මිල ගණන්, Jayanath Engineering (2026-06-15)
+Supports the old objective · PDF || පැරණි අරමුණට සහාය වේ · PDF
+Proof — Unloading platform invoice, work completed (01-Sep-2026) || සාක්ෂි — ගොඩබෑමේ වේදිකා ඉන්වොයිසිය, වැඩ නිම කළා (2026-09-01)
+Supports the old objective · Word || පැරණි අරමුණට සහාය වේ · Word
+Stores objective — NEW (chassis verification of every bike) || ගබඩා අරමුණ — නව (සෑම බයිකයකම චැසි තහවුරු කිරීම)
+Stores action plan — TVS Chassis Verify || ගබඩා ක්‍රියාකාරී සැලැස්ම — TVS Chassis Verify
+For the Stores Manager · 06-12-2026 || ගබඩා කළමනාකරු සඳහා · 2026-12-06
+Results and conclusion · closed 06-12-2026 || ප්‍රතිඵල සහ නිගමනය · 2026-12-06 වසා දමන ලදී
+Steps, targets and monitoring · 06-12-2026 || පියවර, ඉලක්ක සහ අධීක්ෂණය · 2026-12-06
+TVS Chassis Verify — supports the new objective || TVS Chassis Verify — නව අරමුණට සහාය වේ
+Live system · shipment photos and reports kept on Drive || සජීවී පද්ධතිය · නැව්ගත කිරීමේ ඡායාරූප සහ වාර්තා Drive හි තබා ඇත
+Download || බාගන්න
 Review period || සමාලෝචන කාලය
 Once a year, at the Management Review Meeting. || වසරකට වරක්, කළමනාකරණ සමාලෝචන රැස්වීමේදී.
 Why SPARK || SPARK ඇයි
