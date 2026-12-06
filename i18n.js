@@ -500,6 +500,12 @@ Steps, targets and monitoring · 06-12-2026 || පියවර, ඉලක්ක 
 TVS Chassis Verify — supports the new objective || TVS Chassis Verify — නව අරමුණට සහාය වේ
 Live system · shipment photos and reports kept on Drive || සජීවී පද්ධතිය · නැව්ගත කිරීමේ ඡායාරූප සහ වාර්තා Drive හි තබා ඇත
 Download || බාගන්න
+Closed 06-Dec-2026 — not achieved. On-time delivery within 72 hours averaged 67.9% over Apr 2024 – Jun 2026 (27 months) against the 80% target, and 80% was reached in 3 months. Jul and Aug 2026 were 92.5% and 96.2% on the dates recorded (to be confirmed by Delivery); Sep and Oct 2026 cannot be measured because the order received date is empty. The old objective and its supporting data are in Source Documents below. || 2026-12-06 වසා දමන ලදී — සාක්ෂාත් නොවීය. 2024 අප්‍රේල් – 2026 ජූනි (මාස 27) කාලය තුළ පැය 72ක් ඇතුළත නියමිත වේලාවට බෙදාහැරීම සාමාන්‍යයෙන් 67.9% ක් වූ අතර ඉලක්කය 80% විය; 80% ළඟා වූයේ මාස 3කදී පමණි. 2026 ජූලි සහ අගෝස්තු මාසවල සටහන් කළ දිනවලට අනුව 92.5% සහ 96.2% විය (බෙදාහැරීම් අංශය තහවුරු කළ යුතුය); 2026 සැප්තැම්බර් සහ ඔක්තෝබර් මාසවල ඇණවුම ලැබුණු දිනය හිස් බැවින් මැනිය නොහැක. පැරණි අරමුණ සහ එහි පදනම් දත්ත පහත මූලාශ්‍ර ලේඛනවල ඇත.
+Deliver at least 85% of the two-wheel units to dealers within 72 hours of the order received date, every month, with the order received date recorded for 100% of the units. Checked every week, reviewed every month and once a year at the Management Review Meeting. || ඇණවුම ලැබුණු දිනයේ සිට පැය 72ක් ඇතුළත ද්විරෝද වාහන අලෙවිකරුවන් වෙත අවම වශයෙන් 85%ක් සෑම මසකම බෙදාහැරීම, ඒකක 100%ක් සඳහාම ඇණවුම ලැබුණු දිනය සටහන් කිරීම සමඟ. සෑම සතියකම පරීක්ෂා කර, සෑම මසකම සහ වසරකට වරක් කළමනාකරණ සමාලෝචන රැස්වීමේදී සමාලෝචනය කෙරේ.
+Delivery objective — OLD (on-time delivery within 72 hours) || බෙදාහැරීමේ අරමුණ — පැරණි (පැය 72ක් ඇතුළත නියමිත වේලාවට බෙදාහැරීම)
+Data supporting the old objective — Delivery Monitoring Sheet (on-time %) || පැරණි අරමුණට පදනම් දත්ත — බෙදාහැරීම් අධීක්ෂණ පත්‍රිකාව (නියමිත වේලාවට %)
+Monthly results Feb 2024 – Aug 2026, data checks · Excel || මාසික ප්‍රතිඵල 2024 පෙබරවාරි – 2026 අගෝස්තු, දත්ත පරීක්ෂා · Excel
+Delivery objective — NEW (85% within 72 hours) || බෙදාහැරීමේ අරමුණ — නව (පැය 72ක් ඇතුළත 85%)
 Review period || සමාලෝචන කාලය
 Once a year, at the Management Review Meeting. || වසරකට වරක්, කළමනාකරණ සමාලෝචන රැස්වීමේදී.
 Why SPARK || SPARK ඇයි
