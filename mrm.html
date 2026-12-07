@@ -762,8 +762,9 @@ td.strong { color: var(--text-hi); font-weight: 600; }
   function load() {
     if (!tok()) { setTimeout(load, 1500); return; }
     post({ action: 'mrmTodo' }).then(function (r) {
+      if (r.view) err('View-only login: you can see the list but not tick it.');
       rows.forEach(function (row) {
-        row.querySelectorAll('input').forEach(function (i) { i.disabled = false; });
+        row.querySelectorAll('input').forEach(function (i) { i.disabled = !!r.view; });
         show(row, r.items[row.getAttribute('data-todo')] || {});
       });
       count();

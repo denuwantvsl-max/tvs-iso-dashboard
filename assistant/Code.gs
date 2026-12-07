@@ -57,7 +57,7 @@ function doPost(e) {
     var who = session_(body.token);
     if (!who) return json_({ ok: false, auth: false, error: 'Please log in again.' });
     if (body.action === 'view') { log_(who, 'View', String(body.page || '').slice(0, 200), ''); return json_({ ok: true, name: who.name }); }
-    if (body.action === 'mrmTodo') return json_({ ok: true, items: todoRead_() });
+    if (body.action === 'mrmTodo') return json_({ ok: true, items: todoRead_(), view: !!who.view });
     if (body.action === 'mrmTodoSet') return json_(todoSet_(who, body));
     if (body.action === 'logout') { CacheService.getScriptCache().remove('tok_' + body.token); log_(who, 'Logout', '', ''); return json_({ ok: true }); }
     var q = String(body.q || '').trim();
@@ -108,7 +108,8 @@ function checkLimits_() {
 /* ------------------------------------------------------------------ login + access log */
 /*
  * "TVS ISO Dashboard - Access" Google Sheet (made by setupAccess, id in Script Property SHEET_ID):
- *   Users: Username | PIN | Full name | Company / Department | Active (Yes/No) | Valid until (optional date) | Notes
+ *   Users: Username | PIN | Full name | Company / Department | Active (Yes/No) | Valid until (optional date) | Notes | Access
+ *   Access (column H): blank or "Edit" = can tick the MRM to-do list; "View" = view-only (documents only, no ticks or notes).
  *   Log:   Time | Username | Full name | Company / Department | Action | Page / Question | Detail
  * Denuwan types the usernames and PINs into the Users tab himself. A login lasts 6 hours (CacheService maximum).
  * Simple gate: the HTML is still public on GitHub; this keeps casual visitors out and records who used the site.
@@ -131,7 +132,8 @@ function login_(user, pin) {
     var norm = function (s) { return String(s).trim().toLowerCase().replace(/\s+/g, ' '); };
     if (norm(rows[i][0]) === norm(user) || (rows[i][2] && norm(rows[i][2]) === norm(user))) { found = rows[i]; break; }   // username or full name
   }
-  var who = { u: found ? String(found[0]).trim().toLowerCase() : user, name: found ? String(found[2] || user) : '', org: found ? String(found[3] || '') : '' };
+  var who = { u: found ? String(found[0]).trim().toLowerCase() : user, name: found ? String(found[2] || user) : '', org: found ? String(found[3] || '') : '',
+    view: !!(found && /^\s*view/i.test(String(found[7] || ''))) };
   var problem = '';
   if (!found || !String(found[1]).trim() || String(found[1]).trim() !== pin) problem = 'Wrong username or PIN.';
   else if (!/^y/i.test(String(found[4] || 'Yes').trim())) problem = 'This login is switched off. Ask Denuwan.';
@@ -145,7 +147,7 @@ function login_(user, pin) {
   var token = Utilities.getUuid() + Utilities.getUuid().slice(0, 8);
   cache.put('tok_' + token, JSON.stringify(who), SESSION_SECONDS);
   log_(who, 'Login', '', '');
-  return { ok: true, token: token, name: who.name, hours: SESSION_SECONDS / 3600 };
+  return { ok: true, token: token, name: who.name, view: who.view, hours: SESSION_SECONDS / 3600 };
 }
 
 function session_(token) {
@@ -235,6 +237,7 @@ function todoRead_() {
 }
 
 function todoSet_(who, body) {
+  if (who.view) return { ok: false, error: 'This login is view-only. Ask Denuwan to tick items.' };
   var id = String(body.id || '').replace(/[^a-z0-9-]/gi, '').slice(0, 20);
   if (!id) return { ok: false, error: 'Missing item.' };
   var note = String(body.note === undefined ? '' : body.note).slice(0, 500);

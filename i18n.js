@@ -743,6 +743,7 @@ items done || අයිතම අවසන්
 Ticks are saved for everyone and the access log records who ticked. Add a short note if useful. || සලකුණු සැමට සුරැකෙන අතර කවුරුන් සලකුණු කළේද යන්න ප්‍රවේශ ලොගයේ සටහන් වේ. ප්‍රයෝජනවත් නම් කෙටි සටහනක් එක් කරන්න.
 Note || සටහන
 Could not load the saved ticks. Refresh the page. || සුරැකි සලකුණු පූරණය කළ නොහැකි විය. පිටුව නැවුම් කරන්න.
+View-only login: you can see the list but not tick it. || බැලීමට පමණක් ලොගින් එකකි: ඔබට ලැයිස්තුව බැලිය හැකි නමුත් සලකුණු කළ නොහැක.
 Could not save. Check the connection and try again. || සුරැකිය නොහැකි විය. සම්බන්ධතාව පරීක්ෂා කර නැවත උත්සාහ කරන්න.
 The monthly plant management meetings and their action tracker are not part of the ISO management review. They are kept separately on the Plant Operations manager's own dashboard. || මාසික කම්හල් කළමනාකරණ රැස්වීම් සහ ඒවායේ ක්‍රියා අනුගාමිකය ISO කළමනාකරණ සමාලෝචනයේ කොටසක් නොවේ. ඒවා කම්හල් මෙහෙයුම් කළමනාකරුගේම dashboard එකේ වෙනම තබා ඇත.
 What the review must cover || සමාලෝචනයෙන් ආවරණය විය යුතු දේ
