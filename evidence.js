@@ -104,8 +104,9 @@
       { c: '7.1.4', t: 'IOSH Environmental Monitoring 2026–27', type: 'pdf', s: 'ok', u: d('1RRkN81pA2qK777-aedpPZotFsHlSSW79') },
       { c: '7.1.4', t: 'Action plan on IOSH findings (noise, lighting, VOC)', type: 'pdf', s: 'pending', u: 'statutory-certificates.html', n: 'Recommended by IOSH — not done yet' },
       { c: '7.1.5', t: 'Calibration records — Oct 2025 cycle', type: 'pdf', s: 'ok', u: d('1eOan3NHLULggtLiDqhx7tCYb-Y8RF_fA') },
-      { c: '7.1.5', t: 'ICSC 2026 calibration records', type: 'pdf', s: 'pending', u: 'calibration.html', n: 'Issued after payment' },
-      { c: '7.1.5', t: '2 fire pump pressure gauges', type: 'pdf', s: 'pending', u: 'calibration.html', n: 'Still to be calibrated' },
+      { c: '7.1.5', t: 'ICSC calibration certificates 2026–27 — 15 reports', type: 'folder', s: 'ok', u: f('1gAcp8i65nY8pFl_afwJoFrHGkScNuV_N') },
+      { c: '7.1.5', t: 'Fire pump house pressure gauge 1 — C-2026-6675 (08-Dec-2026)', type: 'pdf', s: 'ok', u: d('13aFkjylqUqE9LqAUHTsemVVr6kGTcyFo') },
+      { c: '7.1.5', t: 'Fire pump house pressure gauge 2 — C-2026-6676 (08-Dec-2026)', type: 'pdf', s: 'ok', u: d('1Iyl_ewORG1C7S0l2wQbdSId_uAUAZNI3') },
       { c: '7.2', t: 'Training Records 2024 (+ 2025/26 additions)', type: 'folder', s: 'ok', u: f('1o85DY-O9G3BopufeX3KO6NFUf5kD_3pM') },
       { c: '7.2', t: 'Skill Matrix V1', type: 'excel', s: 'ok', u: d('1KkXeQdJeaWGVJ233Y-GQXJShQ34rJqt4') },
       { c: '7.2', t: 'Competency Matrix of the Organization', type: 'excel', s: 'ok', u: d('1gM0V-7HBMy2r1Xx6j55eZWhoZyX-jc65') },
@@ -156,8 +157,6 @@
     actions: [
       { t: 'Upload the 13-Oct-2026 MRM agenda + minutes (Halcyon)', c: '9.3', o: 'Denuwan', due: '2026-12-15', s: 'Minutes to upload', u: 'mrm.html' },
       { t: 'Act on IOSH 2026–27 findings: hearing protection, line lighting, petrol-filling ventilation', c: '7.1.4', o: 'Plant Operations', due: '2026-12-15', s: 'Action plan needed', u: 'statutory-certificates.html' },
-      { t: 'Calibrate 2 pressure gauges at the fire pump house', c: '7.1.5', o: 'Hirushan', s: 'Open', u: 'calibration.html' },
-      { t: 'Collect ICSC calibration records (on payment)', c: '7.1.5', o: 'Kasun', s: 'Awaiting payment', u: 'calibration.html' },
       { t: 'Department objectives 2026–27 — approve draft', c: '6.2', o: 'MR', s: 'Draft ready', u: 'department-objectives.html' },
       { t: 'Supplier evaluation files — 5 fixes', c: '8.4', o: 'Shantha', s: 'Fix list', u: 'clauses.html#sup' },
       { t: 'Customer satisfaction results 2026', c: '9.1', o: 'Sales', s: 'Results needed', u: 'clauses.html#c-9.1' },
@@ -173,7 +172,7 @@
       { t: 'Factory Engineer — 11 items', by: 'Hoists and lifting platforms', to: '2027-08-08', u: 'factory-engineer-certifications.html' },
       { t: 'IOSH Environmental Monitoring', by: 'Dust · heat · lighting · noise · air', from: '2026-10-14', to: '2027-10-13', u: d('1RRkN81pA2qK777-aedpPZotFsHlSSW79') },
       { t: 'IOSH Generator Flue Gas', by: '250 kVA diesel generator', from: '2026-10-14', to: '2027-10-13', u: d('1m7LLUaShSPr5zbWrjqXYoS0u8StQH9oG') },
-      { t: 'Calibration — ICSC 2026 cycle', by: 'Records issued on payment', from: '2026-10-01', pending: 'records pending', u: 'calibration.html' }
+      { t: 'Calibration — ICSC 2026–27', by: '13 instruments (fire pump house gauges due 07-Dec-2027)', from: '2026-08-31', to: '2027-08-30', u: 'calibration.html', note: 'book ICSC a month before' }
     ],
 
     // IOSH 2026-27 results against the limit (Statutory page). kind 'max' = must stay below, 'min' = must reach.

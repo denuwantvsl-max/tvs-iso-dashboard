@@ -430,7 +430,6 @@ Last score 66 — near the 65 limit || අවසන් ලකුණ 66 — 65 �
 Sheet says B || පත්‍රයේ B ලෙස ඇත
 Sheet says B · last 4 = 67 (quality 60) || පත්‍රයේ B ලෙස ඇත · අවසන් 4 = 67 (තත්ත්වය 60)
 Sheet says B · punctuality scored 0 || පත්‍රයේ B ලෙස ඇත · නියමිත වේලාවට 0 ලකුණු
-Maintenance || නඩත්තුව
 Work orders, PM checklists, daily readings, AI assistant, AI meter-photo reading || වැඩ ඇණවුම්, PM පිරික්සුම් ලැයිස්තු, දෛනික කියවීම්, AI සහායක, AI මීටර ඡායාරූප කියවීම
 Production, Quality, Stores, Delivery || නිෂ්පාදනය, තත්ත්වය, ගබඩාව, බෙදාහැරීම
 Daily figures from the department emails, Pulse cards, AI chat bot for figures || දෙපාර්තමේන්තු ඊමේල්වලින් දෛනික සංඛ්‍යා, Pulse කාඩ්පත්, සංඛ්‍යා සඳහා AI චැට් බොට්
@@ -989,6 +988,49 @@ Completed awareness tests or attendance sheets || සම්පූර්ණ ක�
 None found in Drive — run a short session and keep the sheets || Drive හි කිසිවක් හමු නොවීය — කෙටි සැසියක් පවත්වා පත්‍ර තබා ගන්න
 Quality policy awareness session — keep test papers and attendance || තත්ත්ව ප්‍රතිපත්ති දැනුවත් කිරීමේ සැසිය — පරීක්ෂණ පත්‍ර සහ පැමිණීම තබා ගන්න
 No records || වාර්තා නැත
+📏 2026–27 Calibration Certificates Received || 📏 2026–27 ක්‍රමාංකන සහතික ලැබී ඇත
+ICSC issued 15 calibration reports. 13 instruments were calibrated on 31-Aug and 10-Sep-2026, and the 2 pressure gauges at the fire pump house on 08-Dec-2026. All are valid until Aug–Dec 2027. Each certificate is linked below. || ICSC විසින් ක්‍රමාංකන වාර්තා 15ක් නිකුත් කර ඇත. උපකරණ 13ක් 2026 අගෝ. 31 සහ සැප්. 10 දින ද, ගිනි පොම්ප නිවසේ පීඩන මානක 2 2026 දෙසැ. 08 දින ද ක්‍රමාංකනය කරන ලදී. සියල්ල 2027 අගෝ.–දෙසැ. දක්වා වලංගුය. සෑම සහතිකයක්ම පහත සබැඳි කර ඇත.
+Done — 15 certificates received (Dec 2026) || අවසන් — සහතික 15ම ලැබී ඇත (2026 දෙසැ.)
+Fire pump house || ගිනි පොම්ප නිවස
+2 pressure gauges calibrated 08-Dec-2026 || පීඩන මානක 2 2026 දෙසැ. 08 ක්‍රමාංකනය කරන ලදී
+Next calibration || ඊළඟ ක්‍රමාංකනය
+Aug–Sep 2027 (fire pump house gauges Dec 2027) || 2027 අගෝ.–සැප්. (ගිනි පොම්ප නිවසේ මානක 2027 දෙසැ.)
+2026–27 Calibration Certificates || 2026–27 ක්‍රමාංකන සහතික
+15 reports · ICSC || වාර්තා 15 · ICSC
+Report No. || වාර්තා අංකය
+Instrument || උපකරණය
+Location (per certificate) || ස්ථානය (සහතිකයට අනුව)
+Calibrated || ක්‍රමාංකනය කළ දිනය
+Next due || ඊළඟ දිනය
+Certificate || සහතිකය
+View ↗ || බලන්න ↗
+Pressure gauge — fire pump house (1) || පීඩන මානකය — ගිනි පොම්ප නිවස (1)
+Pressure gauge — fire pump house (2) || පීඩන මානකය — ගිනි පොම්ප නිවස (2)
+Torque tester || ව්‍යාවර්ත පරීක්ෂකය
+Torque wrench || ව්‍යාවර්ත යතුර
+Digital multimeter || ඩිජිටල් බහුමානය
+Voltage tester || වෝල්ටීයතා පරීක්ෂකය
+Feeler gauge set || ෆීලර් ගේජ් කට්ටලය
+Dynamometer || ඩයිනමෝමීටරය
+Leakage tester || කාන්දු පරීක්ෂකය
+Leakage tester pressure gauge || කාන්දු පරීක්ෂක පීඩන මානකය
+Pressure gauge || පීඩන මානකය
+Digital tyre inflator || ඩිජිටල් ටයර් පොම්පය
+Steel tape || වානේ මිනුම් පටිය
+Vernier caliper || වර්නියර් කැලිපරය
+Assembly Section || එකලස් අංශය
+Sub Assembly Line || උප එකලස් රේඛාව
+All 15 certificates — one PDF (as received from ICSC) || සහතික 15ම — එක් PDF ගොනුවක් (ICSC වෙතින් ලැබුණු ලෙස)
+2026–27 ICSC Calibration Certificates folder || 2026–27 ICSC ක්‍රමාංකන සහතික ෆෝල්ඩරය
+Previous Calibration Records || පෙර ක්‍රමාංකන වාර්තා
+Equipment calibration certificates — 2026–27 calibration by ICSC Calibrations, all 15 certificates on file. || උපකරණ ක්‍රමාංකන සහතික — 2026–27 ක්‍රමාංකනය ICSC Calibrations විසින්, සහතික 15ම ගොනුවේ ඇත.
+Calibration certificates 2026–27 — 15 ICSC reports on file. || ක්‍රමාංකන සහතික 2026–27 — ICSC වාර්තා 15ම ගොනුවේ ඇත.
+ICSC calibration certificates 2026–27 — 15 reports || ICSC ක්‍රමාංකන සහතික 2026–27 — වාර්තා 15
+Fire pump house pressure gauge 1 — C-2026-6675 (08-Dec-2026) || ගිනි පොම්ප නිවසේ පීඩන මානකය 1 — C-2026-6675 (2026 දෙසැ. 08)
+Fire pump house pressure gauge 2 — C-2026-6676 (08-Dec-2026) || ගිනි පොම්ප නිවසේ පීඩන මානකය 2 — C-2026-6676 (2026 දෙසැ. 08)
+Calibration — ICSC 2026–27 || ක්‍රමාංකනය — ICSC 2026–27
+13 instruments (fire pump house gauges due 07-Dec-2027) || උපකරණ 13 (ගිනි පොම්ප නිවසේ මානක 2027 දෙසැ. 07)
+book ICSC a month before || මාසයකට පෙර ICSC වෙන් කරන්න
 `;
 
   var DICT = {};

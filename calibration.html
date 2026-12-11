@@ -426,6 +426,13 @@ td.strong { color: var(--text-hi); font-weight: 600; }
 .badge.critical { background: rgba(255,122,122,0.16); color: var(--red); border-color: rgba(255,122,122,0.35); }
 .badge.high { background: rgba(255,194,103,0.16); color: var(--amber); border-color: rgba(255,194,103,0.35); }
 .badge.medium { background: rgba(111,163,255,0.16); color: var(--blue); border-color: rgba(111,163,255,0.35); }
+.badge.ok { background: rgba(94,230,207,0.16); color: var(--teal, #5ee6cf); border-color: rgba(94,230,207,0.35); }
+.alert.ok-alert { background: linear-gradient(135deg, rgba(94,230,207,0.12), rgba(94,230,207,0.02)); border: 1px solid rgba(94,230,207,0.3); box-shadow: inset 0 1px 0 rgba(255,255,255,0.08); }
+html.proj .alert.ok-alert { background: #eefbf8; border-color: #a8e6da; }
+.cal-table td { padding: 10px 12px; }
+.cal-meta { font-size: 11.5px; color: var(--text-low); margin-top: 3px; }
+.cal-view { color: var(--teal, #5ee6cf); font-weight: 700; text-decoration: none; white-space: nowrap; }
+.cal-view:hover { text-decoration: underline; }
 .badge.chronic { background: rgba(255,122,122,0.22); color: #ffc9c9; border: 1px solid rgba(255,122,122,0.5); }
 
 /* ============ Footer ============ */
@@ -509,13 +516,13 @@ td.strong { color: var(--text-hi); font-weight: 600; }
     <div class="page-header">
       <div class="eyebrow">Clause 7.1.5</div>
       <h1>Calibration Records</h1>
-      <div class="page-desc">Equipment calibration certificates — 2026 annual calibration completed by ICSC Calibrations.</div>
+      <div class="page-desc">Equipment calibration certificates — 2026–27 calibration by ICSC Calibrations, all 15 certificates on file.</div>
     </div>
 
-  <div class="alert warn">
+  <div class="alert ok-alert">
     <div>
-      <div class="a-title">📏 2026 Calibration Completed — Records Pending</div>
-      <div class="a-body">ICSC Calibrations (QT2026-0494) completed calibration on site. Calibration records will be issued upon payment. 2 pressure gauges at the fire pump house are still to be calibrated (raised by Hirushan, Maintenance).</div>
+      <div class="a-title">📏 2026–27 Calibration Certificates Received</div>
+      <div class="a-body">ICSC issued 15 calibration reports. 13 instruments were calibrated on 31-Aug and 10-Sep-2026, and the 2 pressure gauges at the fire pump house on 08-Dec-2026. All are valid until Aug–Dec 2027. Each certificate is linked below.</div>
     </div>
   </div>
 
@@ -528,12 +535,45 @@ td.strong { color: var(--text-hi); font-weight: 600; }
       <tr><td class="strong">Scope</td><td>16-item equipment list</td></tr>
       <tr><td class="strong">Cost</td><td>LKR 62,300 (incl. transport)</td></tr>
       <tr><td class="strong">Approval</td><td>Approved by Mr. Kaushal</td></tr>
-      <tr><td class="strong">Status</td><td><span class="badge medium">Calibration done — records issued upon payment</span></td></tr>
-      <tr><td class="strong">Outstanding</td><td><span class="badge high">2 pressure gauges at fire pump house — to calibrate</span></td></tr>
+      <tr><td class="strong">Status</td><td><span class="badge ok">Done — 15 certificates received (Dec 2026)</span></td></tr>
+      <tr><td class="strong">Fire pump house</td><td><span class="badge ok">2 pressure gauges calibrated 08-Dec-2026</span></td></tr>
+      <tr><td class="strong">Next calibration</td><td>Aug–Sep 2027 (fire pump house gauges Dec 2027)</td></tr>
     </table>
   </div>
 
-  <div class="section-title">Existing Calibration Records <span class="count">Oct 2025 cycle</span></div>
+  <div class="section-title">2026–27 Calibration Certificates <span class="count">15 reports · ICSC</span></div>
+  <div class="panel glass">
+    <table class="cal-table">
+      <tr><th>Report No.</th><th>Instrument</th><th>Location (per certificate)</th><th>Calibrated</th><th>Next due</th><th>Certificate</th></tr>
+      <tr><td class="strong">C-2026-6675</td><td>Pressure gauge — fire pump house (1)<div class="cal-meta">WEIKE · 0–15 kg/cm²</div></td><td>ICSC Lab</td><td>08-Dec-2026</td><td>07-Dec-2027</td><td><a class="cal-view" href="https://drive.google.com/file/d/13aFkjylqUqE9LqAUHTsemVVr6kGTcyFo/view" target="_blank">View ↗</a></td></tr>
+      <tr><td class="strong">C-2026-6676</td><td>Pressure gauge — fire pump house (2)<div class="cal-meta">WEIKE · 0–15 kg/cm²</div></td><td>ICSC Lab</td><td>08-Dec-2026</td><td>07-Dec-2027</td><td><a class="cal-view" href="https://drive.google.com/file/d/1Iyl_ewORG1C7S0l2wQbdSId_uAUAZNI3/view" target="_blank">View ↗</a></td></tr>
+      <tr><td class="strong">C-2026-4933</td><td>Torque tester<div class="cal-meta">NEXTECH DTS200N.m · S/N 06407 · 0–200 N·m</div></td><td>ICSC Lab</td><td>10-Sep-2026</td><td>09-Sep-2027</td><td><a class="cal-view" href="https://drive.google.com/file/d/1Qs0XGqBbONPU_QOIOqOiwVYlixmT50Ph/view" target="_blank">View ↗</a></td></tr>
+      <tr><td class="strong">C-2026-4938</td><td>Torque tester<div class="cal-meta">URYU UDT-200E · S/N E12742 · 0–200 N·m</div></td><td>ICSC Lab</td><td>10-Sep-2026</td><td>09-Sep-2027</td><td><a class="cal-view" href="https://drive.google.com/file/d/1v5Rp-_U8SIYNG5CtP2pgMZ1g9sJruNZl/view" target="_blank">View ↗</a></td></tr>
+      <tr><td class="strong">C-2026-4937</td><td>Torque wrench<div class="cal-meta">URYU UDT-25E · S/N E33311 · 0–25 N·m</div></td><td>ICSC Lab</td><td>10-Sep-2026</td><td>09-Sep-2027</td><td><a class="cal-view" href="https://drive.google.com/file/d/1tsRYOToNJqNekND69N2is30yyrHzprVw/view" target="_blank">View ↗</a></td></tr>
+      <tr><td class="strong">C-2026-4936</td><td>Digital multimeter<div class="cal-meta">SDKY VC18A</div></td><td>—</td><td>10-Sep-2026</td><td>09-Sep-2027</td><td><a class="cal-view" href="https://drive.google.com/file/d/188yULe0T1vD5-Lw-u3kL63i5vQoKFaOw/view" target="_blank">View ↗</a></td></tr>
+      <tr><td class="strong">C-2026-4934</td><td>Voltage tester<div class="cal-meta">AC 0–100 V</div></td><td>—</td><td>10-Sep-2026</td><td>—</td><td><a class="cal-view" href="https://drive.google.com/file/d/1d0tRSHt9BQsdq8pOqNQklASUtblk35Z0/view" target="_blank">View ↗</a></td></tr>
+      <tr><td class="strong">C-2026-4935</td><td>Feeler gauge set<div class="cal-meta">19 blades · 0.05–1.00 mm</div></td><td>ICSC Lab</td><td>10-Sep-2026</td><td>09-Sep-2027</td><td><a class="cal-view" href="https://drive.google.com/file/d/1F1TcIOrsshxN0HuMUQdYTzLdfAFZ_qzB/view" target="_blank">View ↗</a></td></tr>
+      <tr><td class="strong">C-2026-4729</td><td>Dynamometer<div class="cal-meta">Triotech Engineering · UHTV25/14</div></td><td>Vehicle Assembly Complex</td><td>31-Aug-2026</td><td>30-Aug-2027</td><td><a class="cal-view" href="https://drive.google.com/file/d/1Bp_H1Ixt8oEZGYVu8nc890UN4xMjlHif/view" target="_blank">View ↗</a></td></tr>
+      <tr><td class="strong">C-2026-4733</td><td>Leakage tester<div class="cal-meta">ASEC · S/N 2752</div></td><td>Assembly Section</td><td>31-Aug-2026</td><td>30-Aug-2027</td><td><a class="cal-view" href="https://drive.google.com/file/d/1NY2lwv1mLTRrH_XzJJCxY3X5-gzrcF1A/view" target="_blank">View ↗</a></td></tr>
+      <tr><td class="strong">C-2026-4732</td><td>Leakage tester pressure gauge<div class="cal-meta">SMS · 0–2 kg/cm²</div></td><td>Assembly Section</td><td>31-Aug-2026</td><td>30-Aug-2027</td><td><a class="cal-view" href="https://drive.google.com/file/d/1msldzT4DrIxYmzc-jJgoYsEVScS8otzr/view" target="_blank">View ↗</a></td></tr>
+      <tr><td class="strong">C-2026-4732</td><td>Pressure gauge<div class="cal-meta">0–20 bar</div></td><td>Assembly Section</td><td>31-Aug-2026</td><td>30-Aug-2027</td><td><a class="cal-view" href="https://drive.google.com/file/d/1VziUsjZzIe-ZLbioRHVmQKi_3tyZA6-Y/view" target="_blank">View ↗</a></td></tr>
+      <tr><td class="strong">C-2026-4734</td><td>Digital tyre inflator<div class="cal-meta">MARUTT · 28–35 psi</div></td><td>Sub Assembly Line</td><td>31-Aug-2026</td><td>30-Aug-2027</td><td><a class="cal-view" href="https://drive.google.com/file/d/1beIq1KsAOgcG0ASU4rSzHwaOkiJqYD0x/view" target="_blank">View ↗</a></td></tr>
+      <tr><td class="strong">C-2026-4598</td><td>Steel tape<div class="cal-meta">VISION 36-1025 · 0–10 m</div></td><td>Rework area</td><td>31-Aug-2026</td><td>30-Aug-2027</td><td><a class="cal-view" href="https://drive.google.com/file/d/13U-hgOrCqBpYbApZUO5jjgEsqErgaWjd/view" target="_blank">View ↗</a></td></tr>
+      <tr><td class="strong">C-2026-4592</td><td>Vernier caliper<div class="cal-meta">0–150 mm</div></td><td>Vehicle Assembly Complex</td><td>31-Aug-2026</td><td>30-Aug-2027</td><td><a class="cal-view" href="https://drive.google.com/file/d/1fXkiOLsLD2RbDH_WGEC5vtaUyCU6NyJn/view" target="_blank">View ↗</a></td></tr>
+    </table>
+    <div class="doc-list" style="margin-top:14px">
+      <a class="doc-row" href="https://drive.google.com/file/d/1nxGLjYZEsLtifNAGNoywr8lDMlx3nsw_/view" target="_blank">
+      <div><div class="name">All 15 certificates — one PDF (as received from ICSC)</div></div>
+      <span class="arrow">↗</span>
+    </a>
+      <a class="doc-row" href="https://drive.google.com/drive/folders/1gAcp8i65nY8pFl_afwJoFrHGkScNuV_N" target="_blank">
+      <div><div class="name">2026–27 ICSC Calibration Certificates folder</div></div>
+      <span class="arrow">↗</span>
+    </a>
+    </div>
+  </div>
+
+  <div class="section-title">Previous Calibration Records <span class="count">Oct 2025 cycle</span></div>
   <div class="panel glass">
     <div class="doc-list">
       <a class="doc-row" href="https://drive.google.com/file/d/1jcAXnaxIziI2ciGtCmYm9fxhCfWOI-LT/view" target="_blank">
