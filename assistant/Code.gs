@@ -54,6 +54,8 @@ function doPost(e) {
   try {
     var body = JSON.parse((e && e.postData && e.postData.contents) || '{}');
     if (body.action === 'login') return json_(login_(body.user, body.pin));
+    var sv = surveyRoute_(body);   // dealer survey (Survey.gs): form actions need no login
+    if (sv) return json_(sv);
     var who = session_(body.token);
     if (!who) return json_({ ok: false, auth: false, error: 'Please log in again.' });
     if (body.action === 'view') { log_(who, 'View', String(body.page || '').slice(0, 200), ''); return json_({ ok: true, name: who.name }); }
